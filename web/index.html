@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="color-scheme" content="light dark" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="icon" href="/favicon-32.png" type="image/png" sizes="32x32" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <!-- The title, the description and what a shared link shows (vite.config.js, link-previews). -->
+    <!-- link-preview -->
+    <link rel="stylesheet" href="/src/style.css" />
+    <!-- On a link straight to a year (/1987 or ?y=1987), keeps the glass out of the first paint and asks for the data at once. -->
+    <script src="/year-link.js"></script>
+  </head>
+  <body>
+    <main class="page">
+      <!-- The scene's poster is in the first paint (vite.config.js puts the default scene's <picture> here);
+           the 3D scene draws under it and takes over once it has drawn. -->
+      <div class="scene" id="scene">
+        <!-- scene-poster -->
+      </div>
+
+      <p class="badge" id="standin" data-standin></p>
+      <p class="scene-note" id="scene-note" role="status" hidden></p>
+      <p class="hint" id="hint" data-wow-hint hidden></p>
+
+      <!-- The one glass layer. State A ("ask"): the centred card with the question and the year field.
+           State B ("answer"): the same element as a slim bar at the bottom with the way back, Share, Sources, the
+           answer and the fact line; the station and the rule are in Sources. -->
+      <div class="stage" id="stage" data-state="ask">
+        <section class="glass" id="glass">
+          <span class="progress" id="progress" aria-hidden="true"></span>
+          <!-- The English words are in the HTML so the card has its size in the first paint (no shift when the
+               script runs); web/src/i18n.js has every string and the script sets Finnish or Swedish. -->
+          <form class="ask" id="year-form" novalidate>
+            <h1 id="question" elementtiming="question">Was it a white Christmas in Helsinki the year you were born?</h1>
+            <label for="year" id="year-label">Year you were born</label>
+            <div class="field">
+              <input id="year" name="year" type="text" inputmode="numeric" pattern="[0-9]*" maxlength="4" autocomplete="off" enterkeyhint="go" aria-describedby="message" placeholder="YYYY" />
+              <button type="submit" class="go" id="show" aria-label="Show" title="Show">
+                <svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </button>
+            </div>
+            <p class="message" id="message" role="status" hidden></p>
+          </form>
+
+          <div class="answer" id="answer" hidden>
+            <button type="button" class="back" id="back" data-wow-back>
+              <span class="back-year" id="back-year"></span>
+              <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path d="M6 15l6-6 6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </button>
+            <button type="button" class="share" id="share">Share this year</button>
+            <div class="answer-text" aria-live="polite">
+              <p class="verdict" id="verdict" hidden></p>
+              <p class="fact" id="fact" elementtiming="fact" hidden></p>
+              <p class="sample" id="sample" hidden></p>
+            </div>
+            <details class="sources" id="sources">
+              <summary id="sources-title"></summary>
+              <ul id="sources-list"></ul>
+            </details>
+            <!-- The scene's museum photo, larger, when its picture in Sources is tapped (filled by the script). -->
+            <dialog class="photo-view" id="photo-view"></dialog>
+          </div>
+          <!-- What the share button did, when there was no share sheet: a line over the bar, so nothing moves, and
+               the same words for screen readers in a live line whose box never changes. -->
+          <p class="share-status" id="share-status" aria-hidden="true"></p>
+          <p class="sr-only" id="share-live" aria-live="polite"></p>
+        </section>
+      </div>
+    </main>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>

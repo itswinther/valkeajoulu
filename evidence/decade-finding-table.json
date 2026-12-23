@@ -1,0 +1,1490 @@
+{
+ "command": "python eval/decade_table.py",
+ "machine": "Windows 10, AMD64",
+ "written_at": "2026-12-20T00:13:45Z",
+ "station": "Helsinki Kaisaniemi",
+ "fmisid": 100971,
+ "source": "Finnish Meteorological Institute, open data",
+ "data_fetched_at": "2026-12-19T18:16:32Z",
+ "accepted_years": [
+  1911,
+  2025
+ ],
+ "definition": "white = snow_cm on the morning of 24 Dec >= threshold; no measurement is never counted as bare",
+ "thresholds_cm": [
+  1,
+  2,
+  5,
+  10
+ ],
+ "by_threshold": {
+  "1": {
+   "decades": [
+    {
+     "from": 1911,
+     "to": 1919,
+     "measured": 9,
+     "white": 8,
+     "white_years": [
+      1911,
+      1913,
+      1914,
+      1915,
+      1916,
+      1917,
+      1918,
+      1919
+     ],
+     "no_measurement": 0
+    },
+    {
+     "from": 1920,
+     "to": 1929,
+     "measured": 10,
+     "white": 6,
+     "white_years": [
+      1921,
+      1922,
+      1923,
+      1925,
+      1926,
+      1927
+     ],
+     "no_measurement": 0
+    },
+    {
+     "from": 1930,
+     "to": 1939,
+     "measured": 10,
+     "white": 6,
+     "white_years": [
+      1931,
+      1933,
+      1935,
+      1937,
+      1938,
+      1939
+     ],
+     "no_measurement": 0
+    },
+    {
+     "from": 1940,
+     "to": 1949,
+     "measured": 10,
+     "white": 8,
+     "white_years": [
+      1940,
+      1941,
+      1942,
+      1943,
+      1944,
+      1945,
+      1947,
+      1948
+     ],
+     "no_measurement": 0
+    },
+    {
+     "from": 1950,
+     "to": 1959,
+     "measured": 10,
+     "white": 4,
+     "white_years": [
+      1952,
+      1955,
+      1958,
+      1959
+     ],
+     "no_measurement": 0
+    },
+    {
+     "from": 1960,
+     "to": 1969,
+     "measured": 10,
+     "white": 9,
+     "white_years": [
+      1961,
+      1962,
+      1963,
+      1964,
+      1965,
+      1966,
+      1967,
+      1968,
+      1969
+     ],
+     "no_measurement": 0
+    },
+    {
+     "from": 1970,
+     "to": 1979,
+     "measured": 10,
+     "white": 8,
+     "white_years": [
+      1970,
+      1971,
+      1973,
+      1975,
+      1976,
+      1977,
+      1978,
+      1979
+     ],
+     "no_measurement": 0
+    },
+    {
+     "from": 1980,
+     "to": 1989,
+     "measured": 10,
+     "white": 6,
+     "white_years": [
+      1981,
+      1984,
+      1986,
+      1987,
+      1988,
+      1989
+     ],
+     "no_measurement": 0
+    },
+    {
+     "from": 1990,
+     "to": 1999,
+     "measured": 10,
+     "white": 7,
+     "white_years": [
+      1990,
+      1993,
+      1995,
+      1996,
+      1997,
+      1998,
+      1999
+     ],
+     "no_measurement": 0
+    },
+    {
+     "from": 2000,
+     "to": 2009,
+     "measured": 10,
+     "white": 6,
+     "white_years": [
+      2001,
+      2002,
+      2003,
+      2004,
+      2005,
+      2009
+     ],
+     "no_measurement": 0
+    },
+    {
+     "from": 2010,
+     "to": 2019,
+     "measured": 10,
+     "white": 4,
+     "white_years": [
+      2010,
+      2012,
+      2014,
+      2018
+     ],
+     "no_measurement": 0
+    },
+    {
+     "from": 2020,
+     "to": 2025,
+     "measured": 6,
+     "white": 3,
+     "white_years": [
+      2021,
+      2022,
+      2023
+     ],
+     "no_measurement": 0
+    }
+   ],
+   "incomplete_1892_1910": {
+    "from": 1892,
+    "to": 1910,
+    "measured": 10,
+    "white": 8,
+    "white_years": [
+     1894,
+     1895,
+     1896,
+     1897,
+     1898,
+     1899,
+     1901,
+     1902
+    ],
+    "no_measurement": 9
+   },
+   "periods": [
+    {
+     "from": 1931,
+     "to": 1960,
+     "measured": 30,
+     "white": 18,
+     "white_years": [
+      1931,
+      1933,
+      1935,
+      1937,
+      1938,
+      1939,
+      1940,
+      1941,
+      1942,
+      1943,
+      1944,
+      1945,
+      1947,
+      1948,
+      1952,
+      1955,
+      1958,
+      1959
+     ],
+     "no_measurement": 0
+    },
+    {
+     "from": 1961,
+     "to": 1990,
+     "measured": 30,
+     "white": 24,
+     "white_years": [
+      1961,
+      1962,
+      1963,
+      1964,
+      1965,
+      1966,
+      1967,
+      1968,
+      1969,
+      1970,
+      1971,
+      1973,
+      1975,
+      1976,
+      1977,
+      1978,
+      1979,
+      1981,
+      1984,
+      1986,
+      1987,
+      1988,
+      1989,
+      1990
+     ],
+     "no_measurement": 0
+    },
+    {
+     "from": 1991,
+     "to": 2020,
+     "measured": 30,
+     "white": 16,
+     "white_years": [
+      1993,
+      1995,
+      1996,
+      1997,
+      1998,
+      1999,
+      2001,
+      2002,
+      2003,
+      2004,
+      2005,
+      2009,
+      2010,
+      2012,
+      2014,
+      2018
+     ],
+     "no_measurement": 0
+    }
+   ],
+   "all_1911_to_last": {
+    "from": 1911,
+    "to": 2025,
+    "measured": 115,
+    "white": 75,
+    "white_years": [
+     1911,
+     1913,
+     1914,
+     1915,
+     1916,
+     1917,
+     1918,
+     1919,
+     1921,
+     1922,
+     1923,
+     1925,
+     1926,
+     1927,
+     1931,
+     1933,
+     1935,
+     1937,
+     1938,
+     1939,
+     1940,
+     1941,
+     1942,
+     1943,
+     1944,
+     1945,
+     1947,
+     1948,
+     1952,
+     1955,
+     1958,
+     1959,
+     1961,
+     1962,
+     1963,
+     1964,
+     1965,
+     1966,
+     1967,
+     1968,
+     1969,
+     1970,
+     1971,
+     1973,
+     1975,
+     1976,
+     1977,
+     1978,
+     1979,
+     1981,
+     1984,
+     1986,
+     1987,
+     1988,
+     1989,
+     1990,
+     1993,
+     1995,
+     1996,
+     1997,
+     1998,
+     1999,
+     2001,
+     2002,
+     2003,
+     2004,
+     2005,
+     2009,
+     2010,
+     2012,
+     2014,
+     2018,
+     2021,
+     2022,
+     2023
+    ],
+    "no_measurement": 0
+   },
+   "longest_white_run": {
+    "length": 11,
+    "runs": [
+     {
+      "from": 1961,
+      "to": 1971
+     }
+    ]
+   },
+   "longest_bare_run": {
+    "length": 3,
+    "runs": [
+     {
+      "from": 1928,
+      "to": 1930
+     },
+     {
+      "from": 1949,
+      "to": 1951
+     },
+     {
+      "from": 2006,
+      "to": 2008
+     },
+     {
+      "from": 2015,
+      "to": 2017
+     }
+    ]
+   }
+  },
+  "2": {
+   "decades": [
+    {
+     "from": 1911,
+     "to": 1919,
+     "measured": 9,
+     "white": 8,
+     "white_years": [
+      1911,
+      1913,
+      1914,
+      1915,
+      1916,
+      1917,
+      1918,
+      1919
+     ],
+     "no_measurement": 0
+    },
+    {
+     "from": 1920,
+     "to": 1929,
+     "measured": 10,
+     "white": 6,
+     "white_years": [
+      1921,
+      1922,
+      1923,
+      1925,
+      1926,
+      1927
+     ],
+     "no_measurement": 0
+    },
+    {
+     "from": 1930,
+     "to": 1939,
+     "measured": 10,
+     "white": 5,
+     "white_years": [
+      1931,
+      1933,
+      1935,
+      1937,
+      1939
+     ],
+     "no_measurement": 0
+    },
+    {
+     "from": 1940,
+     "to": 1949,
+     "measured": 10,
+     "white": 7,
+     "white_years": [
+      1940,
+      1941,
+      1942,
+      1944,
+      1945,
+      1947,
+      1948
+     ],
+     "no_measurement": 0
+    },
+    {
+     "from": 1950,
+     "to": 1959,
+     "measured": 10,
+     "white": 4,
+     "white_years": [
+      1952,
+      1955,
+      1958,
+      1959
+     ],
+     "no_measurement": 0
+    },
+    {
+     "from": 1960,
+     "to": 1969,
+     "measured": 10,
+     "white": 8,
+     "white_years": [
+      1961,
+      1962,
+      1963,
+      1965,
+      1966,
+      1967,
+      1968,
+      1969
+     ],
+     "no_measurement": 0
+    },
+    {
+     "from": 1970,
+     "to": 1979,
+     "measured": 10,
+     "white": 7,
+     "white_years": [
+      1970,
+      1971,
+      1973,
+      1976,
+      1977,
+      1978,
+      1979
+     ],
+     "no_measurement": 0
+    },
+    {
+     "from": 1980,
+     "to": 1989,
+     "measured": 10,
+     "white": 6,
+     "white_years": [
+      1981,
+      1984,
+      1986,
+      1987,
+      1988,
+      1989
+     ],
+     "no_measurement": 0
+    },
+    {
+     "from": 1990,
+     "to": 1999,
+     "measured": 10,
+     "white": 4,
+     "white_years": [
+      1990,
+      1993,
+      1995,
+      1996
+     ],
+     "no_measurement": 0
+    },
+    {
+     "from": 2000,
+     "to": 2009,
+     "measured": 10,
+     "white": 5,
+     "white_years": [
+      2001,
+      2002,
+      2003,
+      2004,
+      2009
+     ],
+     "no_measurement": 0
+    },
+    {
+     "from": 2010,
+     "to": 2019,
+     "measured": 10,
+     "white": 4,
+     "white_years": [
+      2010,
+      2012,
+      2014,
+      2018
+     ],
+     "no_measurement": 0
+    },
+    {
+     "from": 2020,
+     "to": 2025,
+     "measured": 6,
+     "white": 3,
+     "white_years": [
+      2021,
+      2022,
+      2023
+     ],
+     "no_measurement": 0
+    }
+   ],
+   "incomplete_1892_1910": {
+    "from": 1892,
+    "to": 1910,
+    "measured": 10,
+    "white": 7,
+    "white_years": [
+     1894,
+     1895,
+     1896,
+     1897,
+     1899,
+     1901,
+     1902
+    ],
+    "no_measurement": 9
+   },
+   "periods": [
+    {
+     "from": 1931,
+     "to": 1960,
+     "measured": 30,
+     "white": 16,
+     "white_years": [
+      1931,
+      1933,
+      1935,
+      1937,
+      1939,
+      1940,
+      1941,
+      1942,
+      1944,
+      1945,
+      1947,
+      1948,
+      1952,
+      1955,
+      1958,
+      1959
+     ],
+     "no_measurement": 0
+    },
+    {
+     "from": 1961,
+     "to": 1990,
+     "measured": 30,
+     "white": 22,
+     "white_years": [
+      1961,
+      1962,
+      1963,
+      1965,
+      1966,
+      1967,
+      1968,
+      1969,
+      1970,
+      1971,
+      1973,
+      1976,
+      1977,
+      1978,
+      1979,
+      1981,
+      1984,
+      1986,
+      1987,
+      1988,
+      1989,
+      1990
+     ],
+     "no_measurement": 0
+    },
+    {
+     "from": 1991,
+     "to": 2020,
+     "measured": 30,
+     "white": 12,
+     "white_years": [
+      1993,
+      1995,
+      1996,
+      2001,
+      2002,
+      2003,
+      2004,
+      2009,
+      2010,
+      2012,
+      2014,
+      2018
+     ],
+     "no_measurement": 0
+    }
+   ],
+   "all_1911_to_last": {
+    "from": 1911,
+    "to": 2025,
+    "measured": 115,
+    "white": 67,
+    "white_years": [
+     1911,
+     1913,
+     1914,
+     1915,
+     1916,
+     1917,
+     1918,
+     1919,
+     1921,
+     1922,
+     1923,
+     1925,
+     1926,
+     1927,
+     1931,
+     1933,
+     1935,
+     1937,
+     1939,
+     1940,
+     1941,
+     1942,
+     1944,
+     1945,
+     1947,
+     1948,
+     1952,
+     1955,
+     1958,
+     1959,
+     1961,
+     1962,
+     1963,
+     1965,
+     1966,
+     1967,
+     1968,
+     1969,
+     1970,
+     1971,
+     1973,
+     1976,
+     1977,
+     1978,
+     1979,
+     1981,
+     1984,
+     1986,
+     1987,
+     1988,
+     1989,
+     1990,
+     1993,
+     1995,
+     1996,
+     2001,
+     2002,
+     2003,
+     2004,
+     2009,
+     2010,
+     2012,
+     2014,
+     2018,
+     2021,
+     2022,
+     2023
+    ],
+    "no_measurement": 0
+   },
+   "longest_white_run": {
+    "length": 7,
+    "runs": [
+     {
+      "from": 1913,
+      "to": 1919
+     },
+     {
+      "from": 1965,
+      "to": 1971
+     }
+    ]
+   },
+   "longest_bare_run": {
+    "length": 4,
+    "runs": [
+     {
+      "from": 1997,
+      "to": 2000
+     },
+     {
+      "from": 2005,
+      "to": 2008
+     }
+    ]
+   }
+  },
+  "5": {
+   "decades": [
+    {
+     "from": 1911,
+     "to": 1919,
+     "measured": 9,
+     "white": 5,
+     "white_years": [
+      1914,
+      1915,
+      1916,
+      1918,
+      1919
+     ],
+     "no_measurement": 0
+    },
+    {
+     "from": 1920,
+     "to": 1929,
+     "measured": 10,
+     "white": 5,
+     "white_years": [
+      1921,
+      1922,
+      1923,
+      1925,
+      1927
+     ],
+     "no_measurement": 0
+    },
+    {
+     "from": 1930,
+     "to": 1939,
+     "measured": 10,
+     "white": 4,
+     "white_years": [
+      1931,
+      1935,
+      1937,
+      1939
+     ],
+     "no_measurement": 0
+    },
+    {
+     "from": 1940,
+     "to": 1949,
+     "measured": 10,
+     "white": 6,
+     "white_years": [
+      1940,
+      1941,
+      1942,
+      1945,
+      1947,
+      1948
+     ],
+     "no_measurement": 0
+    },
+    {
+     "from": 1950,
+     "to": 1959,
+     "measured": 10,
+     "white": 4,
+     "white_years": [
+      1952,
+      1955,
+      1958,
+      1959
+     ],
+     "no_measurement": 0
+    },
+    {
+     "from": 1960,
+     "to": 1969,
+     "measured": 10,
+     "white": 7,
+     "white_years": [
+      1961,
+      1962,
+      1965,
+      1966,
+      1967,
+      1968,
+      1969
+     ],
+     "no_measurement": 0
+    },
+    {
+     "from": 1970,
+     "to": 1979,
+     "measured": 10,
+     "white": 5,
+     "white_years": [
+      1970,
+      1973,
+      1976,
+      1977,
+      1978
+     ],
+     "no_measurement": 0
+    },
+    {
+     "from": 1980,
+     "to": 1989,
+     "measured": 10,
+     "white": 6,
+     "white_years": [
+      1981,
+      1984,
+      1986,
+      1987,
+      1988,
+      1989
+     ],
+     "no_measurement": 0
+    },
+    {
+     "from": 1990,
+     "to": 1999,
+     "measured": 10,
+     "white": 2,
+     "white_years": [
+      1995,
+      1996
+     ],
+     "no_measurement": 0
+    },
+    {
+     "from": 2000,
+     "to": 2009,
+     "measured": 10,
+     "white": 4,
+     "white_years": [
+      2001,
+      2003,
+      2004,
+      2009
+     ],
+     "no_measurement": 0
+    },
+    {
+     "from": 2010,
+     "to": 2019,
+     "measured": 10,
+     "white": 4,
+     "white_years": [
+      2010,
+      2012,
+      2014,
+      2018
+     ],
+     "no_measurement": 0
+    },
+    {
+     "from": 2020,
+     "to": 2025,
+     "measured": 6,
+     "white": 1,
+     "white_years": [
+      2023
+     ],
+     "no_measurement": 0
+    }
+   ],
+   "incomplete_1892_1910": {
+    "from": 1892,
+    "to": 1910,
+    "measured": 10,
+    "white": 7,
+    "white_years": [
+     1894,
+     1895,
+     1896,
+     1897,
+     1899,
+     1901,
+     1902
+    ],
+    "no_measurement": 9
+   },
+   "periods": [
+    {
+     "from": 1931,
+     "to": 1960,
+     "measured": 30,
+     "white": 14,
+     "white_years": [
+      1931,
+      1935,
+      1937,
+      1939,
+      1940,
+      1941,
+      1942,
+      1945,
+      1947,
+      1948,
+      1952,
+      1955,
+      1958,
+      1959
+     ],
+     "no_measurement": 0
+    },
+    {
+     "from": 1961,
+     "to": 1990,
+     "measured": 30,
+     "white": 18,
+     "white_years": [
+      1961,
+      1962,
+      1965,
+      1966,
+      1967,
+      1968,
+      1969,
+      1970,
+      1973,
+      1976,
+      1977,
+      1978,
+      1981,
+      1984,
+      1986,
+      1987,
+      1988,
+      1989
+     ],
+     "no_measurement": 0
+    },
+    {
+     "from": 1991,
+     "to": 2020,
+     "measured": 30,
+     "white": 10,
+     "white_years": [
+      1995,
+      1996,
+      2001,
+      2003,
+      2004,
+      2009,
+      2010,
+      2012,
+      2014,
+      2018
+     ],
+     "no_measurement": 0
+    }
+   ],
+   "all_1911_to_last": {
+    "from": 1911,
+    "to": 2025,
+    "measured": 115,
+    "white": 53,
+    "white_years": [
+     1914,
+     1915,
+     1916,
+     1918,
+     1919,
+     1921,
+     1922,
+     1923,
+     1925,
+     1927,
+     1931,
+     1935,
+     1937,
+     1939,
+     1940,
+     1941,
+     1942,
+     1945,
+     1947,
+     1948,
+     1952,
+     1955,
+     1958,
+     1959,
+     1961,
+     1962,
+     1965,
+     1966,
+     1967,
+     1968,
+     1969,
+     1970,
+     1973,
+     1976,
+     1977,
+     1978,
+     1981,
+     1984,
+     1986,
+     1987,
+     1988,
+     1989,
+     1995,
+     1996,
+     2001,
+     2003,
+     2004,
+     2009,
+     2010,
+     2012,
+     2014,
+     2018,
+     2023
+    ],
+    "no_measurement": 0
+   },
+   "longest_white_run": {
+    "length": 6,
+    "runs": [
+     {
+      "from": 1965,
+      "to": 1970
+     }
+    ]
+   },
+   "longest_bare_run": {
+    "length": 5,
+    "runs": [
+     {
+      "from": 1990,
+      "to": 1994
+     }
+    ]
+   }
+  },
+  "10": {
+   "decades": [
+    {
+     "from": 1911,
+     "to": 1919,
+     "measured": 9,
+     "white": 5,
+     "white_years": [
+      1914,
+      1915,
+      1916,
+      1918,
+      1919
+     ],
+     "no_measurement": 0
+    },
+    {
+     "from": 1920,
+     "to": 1929,
+     "measured": 10,
+     "white": 4,
+     "white_years": [
+      1921,
+      1923,
+      1925,
+      1927
+     ],
+     "no_measurement": 0
+    },
+    {
+     "from": 1930,
+     "to": 1939,
+     "measured": 10,
+     "white": 4,
+     "white_years": [
+      1931,
+      1935,
+      1937,
+      1939
+     ],
+     "no_measurement": 0
+    },
+    {
+     "from": 1940,
+     "to": 1949,
+     "measured": 10,
+     "white": 1,
+     "white_years": [
+      1941
+     ],
+     "no_measurement": 0
+    },
+    {
+     "from": 1950,
+     "to": 1959,
+     "measured": 10,
+     "white": 4,
+     "white_years": [
+      1952,
+      1955,
+      1958,
+      1959
+     ],
+     "no_measurement": 0
+    },
+    {
+     "from": 1960,
+     "to": 1969,
+     "measured": 10,
+     "white": 4,
+     "white_years": [
+      1965,
+      1966,
+      1967,
+      1969
+     ],
+     "no_measurement": 0
+    },
+    {
+     "from": 1970,
+     "to": 1979,
+     "measured": 10,
+     "white": 5,
+     "white_years": [
+      1970,
+      1973,
+      1976,
+      1977,
+      1978
+     ],
+     "no_measurement": 0
+    },
+    {
+     "from": 1980,
+     "to": 1989,
+     "measured": 10,
+     "white": 5,
+     "white_years": [
+      1981,
+      1986,
+      1987,
+      1988,
+      1989
+     ],
+     "no_measurement": 0
+    },
+    {
+     "from": 1990,
+     "to": 1999,
+     "measured": 10,
+     "white": 2,
+     "white_years": [
+      1995,
+      1996
+     ],
+     "no_measurement": 0
+    },
+    {
+     "from": 2000,
+     "to": 2009,
+     "measured": 10,
+     "white": 3,
+     "white_years": [
+      2001,
+      2003,
+      2009
+     ],
+     "no_measurement": 0
+    },
+    {
+     "from": 2010,
+     "to": 2019,
+     "measured": 10,
+     "white": 2,
+     "white_years": [
+      2010,
+      2012
+     ],
+     "no_measurement": 0
+    },
+    {
+     "from": 2020,
+     "to": 2025,
+     "measured": 6,
+     "white": 1,
+     "white_years": [
+      2023
+     ],
+     "no_measurement": 0
+    }
+   ],
+   "incomplete_1892_1910": {
+    "from": 1892,
+    "to": 1910,
+    "measured": 10,
+    "white": 5,
+    "white_years": [
+     1896,
+     1897,
+     1899,
+     1901,
+     1902
+    ],
+    "no_measurement": 9
+   },
+   "periods": [
+    {
+     "from": 1931,
+     "to": 1960,
+     "measured": 30,
+     "white": 9,
+     "white_years": [
+      1931,
+      1935,
+      1937,
+      1939,
+      1941,
+      1952,
+      1955,
+      1958,
+      1959
+     ],
+     "no_measurement": 0
+    },
+    {
+     "from": 1961,
+     "to": 1990,
+     "measured": 30,
+     "white": 14,
+     "white_years": [
+      1965,
+      1966,
+      1967,
+      1969,
+      1970,
+      1973,
+      1976,
+      1977,
+      1978,
+      1981,
+      1986,
+      1987,
+      1988,
+      1989
+     ],
+     "no_measurement": 0
+    },
+    {
+     "from": 1991,
+     "to": 2020,
+     "measured": 30,
+     "white": 7,
+     "white_years": [
+      1995,
+      1996,
+      2001,
+      2003,
+      2009,
+      2010,
+      2012
+     ],
+     "no_measurement": 0
+    }
+   ],
+   "all_1911_to_last": {
+    "from": 1911,
+    "to": 2025,
+    "measured": 115,
+    "white": 40,
+    "white_years": [
+     1914,
+     1915,
+     1916,
+     1918,
+     1919,
+     1921,
+     1923,
+     1925,
+     1927,
+     1931,
+     1935,
+     1937,
+     1939,
+     1941,
+     1952,
+     1955,
+     1958,
+     1959,
+     1965,
+     1966,
+     1967,
+     1969,
+     1970,
+     1973,
+     1976,
+     1977,
+     1978,
+     1981,
+     1986,
+     1987,
+     1988,
+     1989,
+     1995,
+     1996,
+     2001,
+     2003,
+     2009,
+     2010,
+     2012,
+     2023
+    ],
+    "no_measurement": 0
+   },
+   "longest_white_run": {
+    "length": 4,
+    "runs": [
+     {
+      "from": 1986,
+      "to": 1989
+     }
+    ]
+   },
+   "longest_bare_run": {
+    "length": 10,
+    "runs": [
+     {
+      "from": 1942,
+      "to": 1951
+     },
+     {
+      "from": 2013,
+      "to": 2022
+     }
+    ]
+   }
+  }
+ },
+ "raw_zero_years": [
+  1982,
+  1985,
+  1994,
+  2000
+ ],
+ "raw_minus_one_years_from_1911": 36,
+ "raw_zero_decades": [
+  "1980s",
+  "1990s",
+  "2000s"
+ ],
+ "raw_zero_sensitivity_1cm": {
+  "periods": [
+   {
+    "from": 1931,
+    "to": 1960,
+    "white": 18,
+    "raw_zero_years": [],
+    "white_if_raw_zero_counted": 18,
+    "measured": 30
+   },
+   {
+    "from": 1961,
+    "to": 1990,
+    "white": 24,
+    "raw_zero_years": [
+     1982,
+     1985
+    ],
+    "white_if_raw_zero_counted": 26,
+    "measured": 30
+   },
+   {
+    "from": 1991,
+    "to": 2020,
+    "white": 16,
+    "raw_zero_years": [
+     1994,
+     2000
+    ],
+    "white_if_raw_zero_counted": 18,
+    "measured": 30
+   }
+  ],
+  "all_1911_to_last": {
+   "from": 1911,
+   "to": 2025,
+   "white": 75,
+   "raw_zero_years": [
+    1982,
+    1985,
+    1994,
+    2000
+   ],
+   "white_if_raw_zero_counted": 79,
+   "measured": 115
+  }
+ }
+}

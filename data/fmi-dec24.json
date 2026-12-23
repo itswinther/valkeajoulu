@@ -1,0 +1,1847 @@
+{
+ "station": {
+  "fmisid": 100971,
+  "name": "Helsinki Kaisaniemi",
+  "lat": 60.17523,
+  "lon": 24.94459
+ },
+ "source": {
+  "name": "Finnish Meteorological Institute, open data",
+  "licence": "CC BY 4.0",
+  "stored_query": "fmi::observations::weather::daily::simple",
+  "parameters": [
+   "snow",
+   "rrday",
+   "tday"
+  ],
+  "example_url": "https://opendata.fmi.fi/wfs?service=WFS&version=2.0.0&request=getFeature&storedquery_id=fmi%3A%3Aobservations%3A%3Aweather%3A%3Adaily%3A%3Asimple&fmisid=100971&starttime=1987-12-24T00%3A00%3A00Z&endtime=1987-12-24T00%3A00%3A00Z&parameters=snow%2Crrday%2Ctday"
+ },
+ "conventions": "snow_cm, precip_mm: FMI's -1 (none) is stored as 0; null = no measurement. raw = FMI's own strings.",
+ "fetched_at": "2026-12-19T18:16:32Z",
+ "accepted_years": [
+  1911,
+  2025
+ ],
+ "years": {
+  "1844": {
+   "snow_cm": null,
+   "precip_mm": 0.0,
+   "tmean_c": null,
+   "raw": {
+    "snow": "NaN",
+    "rrday": "-1.0",
+    "tday": "NaN"
+   }
+  },
+  "1845": {
+   "snow_cm": null,
+   "precip_mm": 0.0,
+   "tmean_c": null,
+   "raw": {
+    "snow": "NaN",
+    "rrday": "-1.0",
+    "tday": "NaN"
+   }
+  },
+  "1846": {
+   "snow_cm": null,
+   "precip_mm": 2.0,
+   "tmean_c": null,
+   "raw": {
+    "snow": "NaN",
+    "rrday": "2.0",
+    "tday": "NaN"
+   }
+  },
+  "1847": {
+   "snow_cm": null,
+   "precip_mm": 0.0,
+   "tmean_c": null,
+   "raw": {
+    "snow": "NaN",
+    "rrday": "-1.0",
+    "tday": "NaN"
+   }
+  },
+  "1848": {
+   "snow_cm": null,
+   "precip_mm": 0.0,
+   "tmean_c": null,
+   "raw": {
+    "snow": "NaN",
+    "rrday": "-1.0",
+    "tday": "NaN"
+   }
+  },
+  "1849": {
+   "snow_cm": null,
+   "precip_mm": 0.0,
+   "tmean_c": null,
+   "raw": {
+    "snow": "NaN",
+    "rrday": "-1.0",
+    "tday": "NaN"
+   }
+  },
+  "1850": {
+   "snow_cm": null,
+   "precip_mm": 0.0,
+   "tmean_c": null,
+   "raw": {
+    "snow": "NaN",
+    "rrday": "-1.0",
+    "tday": "NaN"
+   }
+  },
+  "1851": {
+   "snow_cm": null,
+   "precip_mm": 4.5,
+   "tmean_c": null,
+   "raw": {
+    "snow": "NaN",
+    "rrday": "4.5",
+    "tday": "NaN"
+   }
+  },
+  "1852": {
+   "snow_cm": null,
+   "precip_mm": 1.1,
+   "tmean_c": null,
+   "raw": {
+    "snow": "NaN",
+    "rrday": "1.1",
+    "tday": "NaN"
+   }
+  },
+  "1853": {
+   "snow_cm": null,
+   "precip_mm": 0.8,
+   "tmean_c": null,
+   "raw": {
+    "snow": "NaN",
+    "rrday": "0.8",
+    "tday": "NaN"
+   }
+  },
+  "1854": {
+   "snow_cm": null,
+   "precip_mm": 0.0,
+   "tmean_c": null,
+   "raw": {
+    "snow": "NaN",
+    "rrday": "-1.0",
+    "tday": "NaN"
+   }
+  },
+  "1855": {
+   "snow_cm": null,
+   "precip_mm": 0.0,
+   "tmean_c": null,
+   "raw": {
+    "snow": "NaN",
+    "rrday": "-1.0",
+    "tday": "NaN"
+   }
+  },
+  "1856": {
+   "snow_cm": null,
+   "precip_mm": 1.2,
+   "tmean_c": null,
+   "raw": {
+    "snow": "NaN",
+    "rrday": "1.2",
+    "tday": "NaN"
+   }
+  },
+  "1857": {
+   "snow_cm": null,
+   "precip_mm": 0.1,
+   "tmean_c": null,
+   "raw": {
+    "snow": "NaN",
+    "rrday": "0.1",
+    "tday": "NaN"
+   }
+  },
+  "1858": {
+   "snow_cm": null,
+   "precip_mm": 4.9,
+   "tmean_c": null,
+   "raw": {
+    "snow": "NaN",
+    "rrday": "4.9",
+    "tday": "NaN"
+   }
+  },
+  "1859": {
+   "snow_cm": null,
+   "precip_mm": 7.4,
+   "tmean_c": null,
+   "raw": {
+    "snow": "NaN",
+    "rrday": "7.4",
+    "tday": "NaN"
+   }
+  },
+  "1860": {
+   "snow_cm": null,
+   "precip_mm": 0.1,
+   "tmean_c": null,
+   "raw": {
+    "snow": "NaN",
+    "rrday": "0.1",
+    "tday": "NaN"
+   }
+  },
+  "1861": {
+   "snow_cm": null,
+   "precip_mm": 0.0,
+   "tmean_c": null,
+   "raw": {
+    "snow": "NaN",
+    "rrday": "-1.0",
+    "tday": "NaN"
+   }
+  },
+  "1862": {
+   "snow_cm": null,
+   "precip_mm": 1.8,
+   "tmean_c": null,
+   "raw": {
+    "snow": "NaN",
+    "rrday": "1.8",
+    "tday": "NaN"
+   }
+  },
+  "1863": {
+   "snow_cm": null,
+   "precip_mm": 0.8,
+   "tmean_c": null,
+   "raw": {
+    "snow": "NaN",
+    "rrday": "0.8",
+    "tday": "NaN"
+   }
+  },
+  "1864": {
+   "snow_cm": null,
+   "precip_mm": 0.0,
+   "tmean_c": null,
+   "raw": {
+    "snow": "NaN",
+    "rrday": "-1.0",
+    "tday": "NaN"
+   }
+  },
+  "1865": {
+   "snow_cm": null,
+   "precip_mm": 0.0,
+   "tmean_c": null,
+   "raw": {
+    "snow": "NaN",
+    "rrday": "0.0",
+    "tday": "NaN"
+   }
+  },
+  "1866": {
+   "snow_cm": null,
+   "precip_mm": 3.8,
+   "tmean_c": null,
+   "raw": {
+    "snow": "NaN",
+    "rrday": "3.8",
+    "tday": "NaN"
+   }
+  },
+  "1867": {
+   "snow_cm": null,
+   "precip_mm": 2.5,
+   "tmean_c": null,
+   "raw": {
+    "snow": "NaN",
+    "rrday": "2.5",
+    "tday": "NaN"
+   }
+  },
+  "1868": {
+   "snow_cm": null,
+   "precip_mm": 8.6,
+   "tmean_c": null,
+   "raw": {
+    "snow": "NaN",
+    "rrday": "8.6",
+    "tday": "NaN"
+   }
+  },
+  "1869": {
+   "snow_cm": null,
+   "precip_mm": 0.0,
+   "tmean_c": null,
+   "raw": {
+    "snow": "NaN",
+    "rrday": "-1.0",
+    "tday": "NaN"
+   }
+  },
+  "1870": {
+   "snow_cm": null,
+   "precip_mm": 0.0,
+   "tmean_c": null,
+   "raw": {
+    "snow": "NaN",
+    "rrday": "-1.0",
+    "tday": "NaN"
+   }
+  },
+  "1871": {
+   "snow_cm": null,
+   "precip_mm": 0.0,
+   "tmean_c": null,
+   "raw": {
+    "snow": "NaN",
+    "rrday": "-1.0",
+    "tday": "NaN"
+   }
+  },
+  "1872": {
+   "snow_cm": null,
+   "precip_mm": 2.8,
+   "tmean_c": null,
+   "raw": {
+    "snow": "NaN",
+    "rrday": "2.8",
+    "tday": "NaN"
+   }
+  },
+  "1873": {
+   "snow_cm": null,
+   "precip_mm": 0.0,
+   "tmean_c": null,
+   "raw": {
+    "snow": "NaN",
+    "rrday": "-1.0",
+    "tday": "NaN"
+   }
+  },
+  "1874": {
+   "snow_cm": null,
+   "precip_mm": 0.0,
+   "tmean_c": null,
+   "raw": {
+    "snow": "NaN",
+    "rrday": "0.0",
+    "tday": "NaN"
+   }
+  },
+  "1875": {
+   "snow_cm": null,
+   "precip_mm": 4.9,
+   "tmean_c": null,
+   "raw": {
+    "snow": "NaN",
+    "rrday": "4.9",
+    "tday": "NaN"
+   }
+  },
+  "1876": {
+   "snow_cm": null,
+   "precip_mm": 0.0,
+   "tmean_c": null,
+   "raw": {
+    "snow": "NaN",
+    "rrday": "-1.0",
+    "tday": "NaN"
+   }
+  },
+  "1877": {
+   "snow_cm": null,
+   "precip_mm": 0.0,
+   "tmean_c": null,
+   "raw": {
+    "snow": "NaN",
+    "rrday": "-1.0",
+    "tday": "NaN"
+   }
+  },
+  "1878": {
+   "snow_cm": null,
+   "precip_mm": 3.2,
+   "tmean_c": null,
+   "raw": {
+    "snow": "NaN",
+    "rrday": "3.2",
+    "tday": "NaN"
+   }
+  },
+  "1879": {
+   "snow_cm": null,
+   "precip_mm": 0.0,
+   "tmean_c": null,
+   "raw": {
+    "snow": "NaN",
+    "rrday": "-1.0",
+    "tday": "NaN"
+   }
+  },
+  "1880": {
+   "snow_cm": null,
+   "precip_mm": 0.2,
+   "tmean_c": null,
+   "raw": {
+    "snow": "NaN",
+    "rrday": "0.2",
+    "tday": "NaN"
+   }
+  },
+  "1881": {
+   "snow_cm": null,
+   "precip_mm": 0.0,
+   "tmean_c": null,
+   "raw": {
+    "snow": "NaN",
+    "rrday": "-1.0",
+    "tday": "NaN"
+   }
+  },
+  "1882": {
+   "snow_cm": null,
+   "precip_mm": 0.0,
+   "tmean_c": -7.8,
+   "raw": {
+    "snow": "NaN",
+    "rrday": "-1.0",
+    "tday": "-7.8"
+   }
+  },
+  "1883": {
+   "snow_cm": null,
+   "precip_mm": 0.9,
+   "tmean_c": -1.2,
+   "raw": {
+    "snow": "NaN",
+    "rrday": "0.9",
+    "tday": "-1.2"
+   }
+  },
+  "1884": {
+   "snow_cm": null,
+   "precip_mm": 0.0,
+   "tmean_c": -4.6,
+   "raw": {
+    "snow": "NaN",
+    "rrday": "-1.0",
+    "tday": "-4.6"
+   }
+  },
+  "1885": {
+   "snow_cm": null,
+   "precip_mm": 0.0,
+   "tmean_c": 0.9,
+   "raw": {
+    "snow": "NaN",
+    "rrday": "-1.0",
+    "tday": "0.9"
+   }
+  },
+  "1886": {
+   "snow_cm": null,
+   "precip_mm": 0.1,
+   "tmean_c": -1.7,
+   "raw": {
+    "snow": "NaN",
+    "rrday": "0.1",
+    "tday": "-1.7"
+   }
+  },
+  "1887": {
+   "snow_cm": null,
+   "precip_mm": 0.4,
+   "tmean_c": -3.2,
+   "raw": {
+    "snow": "NaN",
+    "rrday": "0.4",
+    "tday": "-3.2"
+   }
+  },
+  "1888": {
+   "snow_cm": null,
+   "precip_mm": 0.0,
+   "tmean_c": -8.7,
+   "raw": {
+    "snow": "NaN",
+    "rrday": "-1.0",
+    "tday": "-8.7"
+   }
+  },
+  "1889": {
+   "snow_cm": null,
+   "precip_mm": 0.0,
+   "tmean_c": -1.7,
+   "raw": {
+    "snow": "NaN",
+    "rrday": "-1.0",
+    "tday": "-1.7"
+   }
+  },
+  "1890": {
+   "snow_cm": null,
+   "precip_mm": 0.0,
+   "tmean_c": -5.1,
+   "raw": {
+    "snow": "NaN",
+    "rrday": "-1.0",
+    "tday": "-5.1"
+   }
+  },
+  "1891": {
+   "snow_cm": null,
+   "precip_mm": 0.0,
+   "tmean_c": -1.4,
+   "raw": {
+    "snow": "NaN",
+    "rrday": "-1.0",
+    "tday": "-1.4"
+   }
+  },
+  "1892": {
+   "snow_cm": 0,
+   "precip_mm": 0.2,
+   "tmean_c": -11.6,
+   "raw": {
+    "snow": "-1.0",
+    "rrday": "0.2",
+    "tday": "-11.6"
+   }
+  },
+  "1893": {
+   "snow_cm": 0,
+   "precip_mm": 1.1,
+   "tmean_c": 2.6,
+   "raw": {
+    "snow": "-1.0",
+    "rrday": "1.1",
+    "tday": "2.6"
+   }
+  },
+  "1894": {
+   "snow_cm": 6,
+   "precip_mm": 0.3,
+   "tmean_c": -0.1,
+   "raw": {
+    "snow": "6.0",
+    "rrday": "0.3",
+    "tday": "-0.1"
+   }
+  },
+  "1895": {
+   "snow_cm": 7,
+   "precip_mm": 0.0,
+   "tmean_c": -7.1,
+   "raw": {
+    "snow": "7.0",
+    "rrday": "-1.0",
+    "tday": "-7.1"
+   }
+  },
+  "1896": {
+   "snow_cm": 42,
+   "precip_mm": 0.4,
+   "tmean_c": -5.7,
+   "raw": {
+    "snow": "42.0",
+    "rrday": "0.4",
+    "tday": "-5.7"
+   }
+  },
+  "1897": {
+   "snow_cm": 16,
+   "precip_mm": 0.0,
+   "tmean_c": -13.5,
+   "raw": {
+    "snow": "16.0",
+    "rrday": "-1.0",
+    "tday": "-13.5"
+   }
+  },
+  "1898": {
+   "snow_cm": 1,
+   "precip_mm": 0.0,
+   "tmean_c": 1.8,
+   "raw": {
+    "snow": "1.0",
+    "rrday": "-1.0",
+    "tday": "1.8"
+   }
+  },
+  "1899": {
+   "snow_cm": 11,
+   "precip_mm": 0.0,
+   "tmean_c": -10.6,
+   "raw": {
+    "snow": "11.0",
+    "rrday": "-1.0",
+    "tday": "-10.6"
+   }
+  },
+  "1900": {
+   "snow_cm": null,
+   "precip_mm": 0.0,
+   "tmean_c": -2.2,
+   "raw": {
+    "snow": "NaN",
+    "rrday": "-1.0",
+    "tday": "-2.2"
+   }
+  },
+  "1901": {
+   "snow_cm": 39,
+   "precip_mm": 0.7,
+   "tmean_c": -12.8,
+   "raw": {
+    "snow": "39.0",
+    "rrday": "0.7",
+    "tday": "-12.8"
+   }
+  },
+  "1902": {
+   "snow_cm": 25,
+   "precip_mm": 0.0,
+   "tmean_c": 0.4,
+   "raw": {
+    "snow": "25.0",
+    "rrday": "-1.0",
+    "tday": "0.4"
+   }
+  },
+  "1903": {
+   "snow_cm": null,
+   "precip_mm": 0.0,
+   "tmean_c": 1.6,
+   "raw": {
+    "snow": "NaN",
+    "rrday": "-1.0",
+    "tday": "1.6"
+   }
+  },
+  "1904": {
+   "snow_cm": null,
+   "precip_mm": 1.3,
+   "tmean_c": -7.1,
+   "raw": {
+    "snow": "NaN",
+    "rrday": "1.3",
+    "tday": "-7.1"
+   }
+  },
+  "1905": {
+   "snow_cm": null,
+   "precip_mm": 0.0,
+   "tmean_c": -4.1,
+   "raw": {
+    "snow": "NaN",
+    "rrday": "-1.0",
+    "tday": "-4.1"
+   }
+  },
+  "1906": {
+   "snow_cm": null,
+   "precip_mm": 0.0,
+   "tmean_c": 0.5,
+   "raw": {
+    "snow": "NaN",
+    "rrday": "-1.0",
+    "tday": "0.5"
+   }
+  },
+  "1907": {
+   "snow_cm": null,
+   "precip_mm": 0.4,
+   "tmean_c": -15.0,
+   "raw": {
+    "snow": "NaN",
+    "rrday": "0.4",
+    "tday": "-15.0"
+   }
+  },
+  "1908": {
+   "snow_cm": null,
+   "precip_mm": 0.0,
+   "tmean_c": 1.9,
+   "raw": {
+    "snow": "NaN",
+    "rrday": "-1.0",
+    "tday": "1.9"
+   }
+  },
+  "1909": {
+   "snow_cm": null,
+   "precip_mm": 3.4,
+   "tmean_c": -4.3,
+   "raw": {
+    "snow": "NaN",
+    "rrday": "3.4",
+    "tday": "-4.3"
+   }
+  },
+  "1910": {
+   "snow_cm": null,
+   "precip_mm": 7.5,
+   "tmean_c": 2.8,
+   "raw": {
+    "snow": "NaN",
+    "rrday": "7.5",
+    "tday": "2.8"
+   }
+  },
+  "1911": {
+   "snow_cm": 2,
+   "precip_mm": 0.0,
+   "tmean_c": -3.1,
+   "raw": {
+    "snow": "2.0",
+    "rrday": "-1.0",
+    "tday": "-3.1"
+   }
+  },
+  "1912": {
+   "snow_cm": 0,
+   "precip_mm": 3.0,
+   "tmean_c": 0.7,
+   "raw": {
+    "snow": "-1.0",
+    "rrday": "3.0",
+    "tday": "0.7"
+   }
+  },
+  "1913": {
+   "snow_cm": 3,
+   "precip_mm": 0.0,
+   "tmean_c": -11.9,
+   "raw": {
+    "snow": "3.0",
+    "rrday": "-1.0",
+    "tday": "-11.9"
+   }
+  },
+  "1914": {
+   "snow_cm": 20,
+   "precip_mm": 4.8,
+   "tmean_c": -0.3,
+   "raw": {
+    "snow": "20.0",
+    "rrday": "4.8",
+    "tday": "-0.3"
+   }
+  },
+  "1915": {
+   "snow_cm": 63,
+   "precip_mm": 0.0,
+   "tmean_c": -23.9,
+   "raw": {
+    "snow": "63.0",
+    "rrday": "-1.0",
+    "tday": "-23.9"
+   }
+  },
+  "1916": {
+   "snow_cm": 11,
+   "precip_mm": 14.4,
+   "tmean_c": -4.7,
+   "raw": {
+    "snow": "11.0",
+    "rrday": "14.4",
+    "tday": "-4.7"
+   }
+  },
+  "1917": {
+   "snow_cm": 3,
+   "precip_mm": 1.7,
+   "tmean_c": -0.4,
+   "raw": {
+    "snow": "3.0",
+    "rrday": "1.7",
+    "tday": "-0.4"
+   }
+  },
+  "1918": {
+   "snow_cm": 27,
+   "precip_mm": 7.3,
+   "tmean_c": -2.5,
+   "raw": {
+    "snow": "27.0",
+    "rrday": "7.3",
+    "tday": "-2.5"
+   }
+  },
+  "1919": {
+   "snow_cm": 19,
+   "precip_mm": 0.4,
+   "tmean_c": -12.7,
+   "raw": {
+    "snow": "19.0",
+    "rrday": "0.4",
+    "tday": "-12.7"
+   }
+  },
+  "1920": {
+   "snow_cm": 0,
+   "precip_mm": 2.3,
+   "tmean_c": 1.7,
+   "raw": {
+    "snow": "-1.0",
+    "rrday": "2.3",
+    "tday": "1.7"
+   }
+  },
+  "1921": {
+   "snow_cm": 27,
+   "precip_mm": 2.3,
+   "tmean_c": -1.1,
+   "raw": {
+    "snow": "27.0",
+    "rrday": "2.3",
+    "tday": "-1.1"
+   }
+  },
+  "1922": {
+   "snow_cm": 9,
+   "precip_mm": 0.5,
+   "tmean_c": 1.1,
+   "raw": {
+    "snow": "9.0",
+    "rrday": "0.5",
+    "tday": "1.1"
+   }
+  },
+  "1923": {
+   "snow_cm": 10,
+   "precip_mm": 0.0,
+   "tmean_c": -17.9,
+   "raw": {
+    "snow": "10.0",
+    "rrday": "-1.0",
+    "tday": "-17.9"
+   }
+  },
+  "1924": {
+   "snow_cm": 0,
+   "precip_mm": 1.1,
+   "tmean_c": 2.4,
+   "raw": {
+    "snow": "-1.0",
+    "rrday": "1.1",
+    "tday": "2.4"
+   }
+  },
+  "1925": {
+   "snow_cm": 22,
+   "precip_mm": 14.3,
+   "tmean_c": -6.6,
+   "raw": {
+    "snow": "22.0",
+    "rrday": "14.3",
+    "tday": "-6.6"
+   }
+  },
+  "1926": {
+   "snow_cm": 4,
+   "precip_mm": 0.0,
+   "tmean_c": -2.7,
+   "raw": {
+    "snow": "4.0",
+    "rrday": "-1.0",
+    "tday": "-2.7"
+   }
+  },
+  "1927": {
+   "snow_cm": 20,
+   "precip_mm": 10.6,
+   "tmean_c": -5.3,
+   "raw": {
+    "snow": "20.0",
+    "rrday": "10.6",
+    "tday": "-5.3"
+   }
+  },
+  "1928": {
+   "snow_cm": 0,
+   "precip_mm": 0.2,
+   "tmean_c": 2.8,
+   "raw": {
+    "snow": "-1.0",
+    "rrday": "0.2",
+    "tday": "2.8"
+   }
+  },
+  "1929": {
+   "snow_cm": 0,
+   "precip_mm": 0.6,
+   "tmean_c": -1.0,
+   "raw": {
+    "snow": "-1.0",
+    "rrday": "0.6",
+    "tday": "-1.0"
+   }
+  },
+  "1930": {
+   "snow_cm": 0,
+   "precip_mm": 1.5,
+   "tmean_c": -5.4,
+   "raw": {
+    "snow": "-1.0",
+    "rrday": "1.5",
+    "tday": "-5.4"
+   }
+  },
+  "1931": {
+   "snow_cm": 49,
+   "precip_mm": 1.9,
+   "tmean_c": 1.2,
+   "raw": {
+    "snow": "49.0",
+    "rrday": "1.9",
+    "tday": "1.2"
+   }
+  },
+  "1932": {
+   "snow_cm": 0,
+   "precip_mm": 0.5,
+   "tmean_c": 2.7,
+   "raw": {
+    "snow": "-1.0",
+    "rrday": "0.5",
+    "tday": "2.7"
+   }
+  },
+  "1933": {
+   "snow_cm": 3,
+   "precip_mm": 0.0,
+   "tmean_c": -1.4,
+   "raw": {
+    "snow": "3.0",
+    "rrday": "-1.0",
+    "tday": "-1.4"
+   }
+  },
+  "1934": {
+   "snow_cm": 0,
+   "precip_mm": 0.0,
+   "tmean_c": -4.0,
+   "raw": {
+    "snow": "-1.0",
+    "rrday": "-1.0",
+    "tday": "-4.0"
+   }
+  },
+  "1935": {
+   "snow_cm": 18,
+   "precip_mm": 0.0,
+   "tmean_c": 2.0,
+   "raw": {
+    "snow": "18.0",
+    "rrday": "-1.0",
+    "tday": "2.0"
+   }
+  },
+  "1936": {
+   "snow_cm": 0,
+   "precip_mm": 0.2,
+   "tmean_c": 1.7,
+   "raw": {
+    "snow": "-1.0",
+    "rrday": "0.2",
+    "tday": "1.7"
+   }
+  },
+  "1937": {
+   "snow_cm": 30,
+   "precip_mm": 0.0,
+   "tmean_c": -2.1,
+   "raw": {
+    "snow": "30.0",
+    "rrday": "0.0",
+    "tday": "-2.1"
+   }
+  },
+  "1938": {
+   "snow_cm": 1,
+   "precip_mm": 0.2,
+   "tmean_c": -10.8,
+   "raw": {
+    "snow": "1.0",
+    "rrday": "0.2",
+    "tday": "-10.8"
+   }
+  },
+  "1939": {
+   "snow_cm": 14,
+   "precip_mm": 0.0,
+   "tmean_c": -15.8,
+   "raw": {
+    "snow": "14.0",
+    "rrday": "-1.0",
+    "tday": "-15.8"
+   }
+  },
+  "1940": {
+   "snow_cm": 5,
+   "precip_mm": 0.0,
+   "tmean_c": -6.4,
+   "raw": {
+    "snow": "5.0",
+    "rrday": "-1.0",
+    "tday": "-6.4"
+   }
+  },
+  "1941": {
+   "snow_cm": 52,
+   "precip_mm": 1.4,
+   "tmean_c": -9.9,
+   "raw": {
+    "snow": "52.0",
+    "rrday": "1.4",
+    "tday": "-9.9"
+   }
+  },
+  "1942": {
+   "snow_cm": 5,
+   "precip_mm": 1.0,
+   "tmean_c": 1.9,
+   "raw": {
+    "snow": "5.0",
+    "rrday": "1.0",
+    "tday": "1.9"
+   }
+  },
+  "1943": {
+   "snow_cm": 1,
+   "precip_mm": 0.2,
+   "tmean_c": 2.5,
+   "raw": {
+    "snow": "1.0",
+    "rrday": "0.2",
+    "tday": "2.5"
+   }
+  },
+  "1944": {
+   "snow_cm": 2,
+   "precip_mm": 0.0,
+   "tmean_c": 1.7,
+   "raw": {
+    "snow": "2.0",
+    "rrday": "0.0",
+    "tday": "1.7"
+   }
+  },
+  "1945": {
+   "snow_cm": 6,
+   "precip_mm": 0.0,
+   "tmean_c": -17.1,
+   "raw": {
+    "snow": "6.0",
+    "rrday": "0.0",
+    "tday": "-17.1"
+   }
+  },
+  "1946": {
+   "snow_cm": 0,
+   "precip_mm": 0.0,
+   "tmean_c": 0.0,
+   "raw": {
+    "snow": "-1.0",
+    "rrday": "0.0",
+    "tday": "0.0"
+   }
+  },
+  "1947": {
+   "snow_cm": 8,
+   "precip_mm": 7.4,
+   "tmean_c": -11.8,
+   "raw": {
+    "snow": "8.0",
+    "rrday": "7.4",
+    "tday": "-11.8"
+   }
+  },
+  "1948": {
+   "snow_cm": 7,
+   "precip_mm": 0.1,
+   "tmean_c": -3.0,
+   "raw": {
+    "snow": "7.0",
+    "rrday": "0.1",
+    "tday": "-3.0"
+   }
+  },
+  "1949": {
+   "snow_cm": 0,
+   "precip_mm": 3.6,
+   "tmean_c": -0.8,
+   "raw": {
+    "snow": "-1.0",
+    "rrday": "3.6",
+    "tday": "-0.8"
+   }
+  },
+  "1950": {
+   "snow_cm": 0,
+   "precip_mm": 1.0,
+   "tmean_c": -2.8,
+   "raw": {
+    "snow": "-1.0",
+    "rrday": "1.0",
+    "tday": "-2.8"
+   }
+  },
+  "1951": {
+   "snow_cm": 0,
+   "precip_mm": 0.0,
+   "tmean_c": 3.6,
+   "raw": {
+    "snow": "-1.0",
+    "rrday": "-1.0",
+    "tday": "3.6"
+   }
+  },
+  "1952": {
+   "snow_cm": 17,
+   "precip_mm": 0.6,
+   "tmean_c": 1.0,
+   "raw": {
+    "snow": "17.0",
+    "rrday": "0.6",
+    "tday": "1.0"
+   }
+  },
+  "1953": {
+   "snow_cm": 0,
+   "precip_mm": 0.3,
+   "tmean_c": -0.5,
+   "raw": {
+    "snow": "-1.0",
+    "rrday": "0.3",
+    "tday": "-0.5"
+   }
+  },
+  "1954": {
+   "snow_cm": 0,
+   "precip_mm": 3.9,
+   "tmean_c": 0.7,
+   "raw": {
+    "snow": "-1.0",
+    "rrday": "3.9",
+    "tday": "0.7"
+   }
+  },
+  "1955": {
+   "snow_cm": 34,
+   "precip_mm": 0.1,
+   "tmean_c": -11.3,
+   "raw": {
+    "snow": "34.0",
+    "rrday": "0.1",
+    "tday": "-11.3"
+   }
+  },
+  "1956": {
+   "snow_cm": 0,
+   "precip_mm": 0.0,
+   "tmean_c": -6.6,
+   "raw": {
+    "snow": "-1.0",
+    "rrday": "-1.0",
+    "tday": "-6.6"
+   }
+  },
+  "1957": {
+   "snow_cm": 0,
+   "precip_mm": 2.1,
+   "tmean_c": 3.0,
+   "raw": {
+    "snow": "-1.0",
+    "rrday": "2.1",
+    "tday": "3.0"
+   }
+  },
+  "1958": {
+   "snow_cm": 16,
+   "precip_mm": 0.4,
+   "tmean_c": -0.1,
+   "raw": {
+    "snow": "16.0",
+    "rrday": "0.4",
+    "tday": "-0.1"
+   }
+  },
+  "1959": {
+   "snow_cm": 29,
+   "precip_mm": 0.6,
+   "tmean_c": -1.8,
+   "raw": {
+    "snow": "29.0",
+    "rrday": "0.6",
+    "tday": "-1.8"
+   }
+  },
+  "1960": {
+   "snow_cm": 0,
+   "precip_mm": 1.1,
+   "tmean_c": 2.3,
+   "raw": {
+    "snow": "-1.0",
+    "rrday": "1.1",
+    "tday": "2.3"
+   }
+  },
+  "1961": {
+   "snow_cm": 7,
+   "precip_mm": 0.8,
+   "tmean_c": -4.8,
+   "raw": {
+    "snow": "7.0",
+    "rrday": "0.8",
+    "tday": "-4.8"
+   }
+  },
+  "1962": {
+   "snow_cm": 5,
+   "precip_mm": 0.0,
+   "tmean_c": -1.7,
+   "raw": {
+    "snow": "5.0",
+    "rrday": "-1.0",
+    "tday": "-1.7"
+   }
+  },
+  "1963": {
+   "snow_cm": 4,
+   "precip_mm": 0.0,
+   "tmean_c": 0.5,
+   "raw": {
+    "snow": "4.0",
+    "rrday": "-1.0",
+    "tday": "0.5"
+   }
+  },
+  "1964": {
+   "snow_cm": 1,
+   "precip_mm": 0.0,
+   "tmean_c": 0.4,
+   "raw": {
+    "snow": "1.0",
+    "rrday": "-1.0",
+    "tday": "0.4"
+   }
+  },
+  "1965": {
+   "snow_cm": 52,
+   "precip_mm": 0.0,
+   "tmean_c": -2.4,
+   "raw": {
+    "snow": "52.0",
+    "rrday": "-1.0",
+    "tday": "-2.4"
+   }
+  },
+  "1966": {
+   "snow_cm": 35,
+   "precip_mm": 5.9,
+   "tmean_c": -3.1,
+   "raw": {
+    "snow": "35.0",
+    "rrday": "5.9",
+    "tday": "-3.1"
+   }
+  },
+  "1967": {
+   "snow_cm": 12,
+   "precip_mm": 0.2,
+   "tmean_c": -18.7,
+   "raw": {
+    "snow": "12.0",
+    "rrday": "0.2",
+    "tday": "-18.7"
+   }
+  },
+  "1968": {
+   "snow_cm": 5,
+   "precip_mm": 0.7,
+   "tmean_c": 0.9,
+   "raw": {
+    "snow": "5.0",
+    "rrday": "0.7",
+    "tday": "0.9"
+   }
+  },
+  "1969": {
+   "snow_cm": 19,
+   "precip_mm": 0.1,
+   "tmean_c": -6.4,
+   "raw": {
+    "snow": "19.0",
+    "rrday": "0.1",
+    "tday": "-6.4"
+   }
+  },
+  "1970": {
+   "snow_cm": 22,
+   "precip_mm": 0.0,
+   "tmean_c": -7.7,
+   "raw": {
+    "snow": "22.0",
+    "rrday": "0.0",
+    "tday": "-7.7"
+   }
+  },
+  "1971": {
+   "snow_cm": 2,
+   "precip_mm": 2.3,
+   "tmean_c": 0.1,
+   "raw": {
+    "snow": "2.0",
+    "rrday": "2.3",
+    "tday": "0.1"
+   }
+  },
+  "1972": {
+   "snow_cm": 0,
+   "precip_mm": 0.1,
+   "tmean_c": 2.4,
+   "raw": {
+    "snow": "-1.0",
+    "rrday": "0.1",
+    "tday": "2.4"
+   }
+  },
+  "1973": {
+   "snow_cm": 25,
+   "precip_mm": 0.0,
+   "tmean_c": -2.6,
+   "raw": {
+    "snow": "25.0",
+    "rrday": "-1.0",
+    "tday": "-2.6"
+   }
+  },
+  "1974": {
+   "snow_cm": 0,
+   "precip_mm": 0.1,
+   "tmean_c": 3.8,
+   "raw": {
+    "snow": "-1.0",
+    "rrday": "0.1",
+    "tday": "3.8"
+   }
+  },
+  "1975": {
+   "snow_cm": 1,
+   "precip_mm": 3.3,
+   "tmean_c": -1.4,
+   "raw": {
+    "snow": "1.0",
+    "rrday": "3.3",
+    "tday": "-1.4"
+   }
+  },
+  "1976": {
+   "snow_cm": 10,
+   "precip_mm": 0.1,
+   "tmean_c": -2.6,
+   "raw": {
+    "snow": "10.0",
+    "rrday": "0.1",
+    "tday": "-2.6"
+   }
+  },
+  "1977": {
+   "snow_cm": 10,
+   "precip_mm": 17.1,
+   "tmean_c": -0.3,
+   "raw": {
+    "snow": "10.0",
+    "rrday": "17.1",
+    "tday": "-0.3"
+   }
+  },
+  "1978": {
+   "snow_cm": 14,
+   "precip_mm": 0.2,
+   "tmean_c": -15.0,
+   "raw": {
+    "snow": "14.0",
+    "rrday": "0.2",
+    "tday": "-15.0"
+   }
+  },
+  "1979": {
+   "snow_cm": 4,
+   "precip_mm": 0.1,
+   "tmean_c": 2.5,
+   "raw": {
+    "snow": "4.0",
+    "rrday": "0.1",
+    "tday": "2.5"
+   }
+  },
+  "1980": {
+   "snow_cm": 0,
+   "precip_mm": 3.3,
+   "tmean_c": 1.0,
+   "raw": {
+    "snow": "-1.0",
+    "rrday": "3.3",
+    "tday": "1.0"
+   }
+  },
+  "1981": {
+   "snow_cm": 40,
+   "precip_mm": 5.1,
+   "tmean_c": -10.0,
+   "raw": {
+    "snow": "40.0",
+    "rrday": "5.1",
+    "tday": "-10.0"
+   }
+  },
+  "1982": {
+   "snow_cm": 0,
+   "precip_mm": 3.1,
+   "tmean_c": 2.5,
+   "raw": {
+    "snow": "0.0",
+    "rrday": "3.1",
+    "tday": "2.5"
+   }
+  },
+  "1983": {
+   "snow_cm": 0,
+   "precip_mm": 1.1,
+   "tmean_c": 1.0,
+   "raw": {
+    "snow": "-1.0",
+    "rrday": "1.1",
+    "tday": "1.0"
+   }
+  },
+  "1984": {
+   "snow_cm": 7,
+   "precip_mm": 0.2,
+   "tmean_c": 2.4,
+   "raw": {
+    "snow": "7.0",
+    "rrday": "0.2",
+    "tday": "2.4"
+   }
+  },
+  "1985": {
+   "snow_cm": 0,
+   "precip_mm": 0.7,
+   "tmean_c": 1.7,
+   "raw": {
+    "snow": "0.0",
+    "rrday": "0.7",
+    "tday": "1.7"
+   }
+  },
+  "1986": {
+   "snow_cm": 16,
+   "precip_mm": 0.0,
+   "tmean_c": -12.3,
+   "raw": {
+    "snow": "16.0",
+    "rrday": "-1.0",
+    "tday": "-12.3"
+   }
+  },
+  "1987": {
+   "snow_cm": 11,
+   "precip_mm": 0.0,
+   "tmean_c": 0.1,
+   "raw": {
+    "snow": "11.0",
+    "rrday": "0.0",
+    "tday": "0.1"
+   }
+  },
+  "1988": {
+   "snow_cm": 25,
+   "precip_mm": 0.0,
+   "tmean_c": -7.2,
+   "raw": {
+    "snow": "25.0",
+    "rrday": "0.0",
+    "tday": "-7.2"
+   }
+  },
+  "1989": {
+   "snow_cm": 26,
+   "precip_mm": 0.1,
+   "tmean_c": -0.9,
+   "raw": {
+    "snow": "26.0",
+    "rrday": "0.1",
+    "tday": "-0.9"
+   }
+  },
+  "1990": {
+   "snow_cm": 4,
+   "precip_mm": 0.2,
+   "tmean_c": 2.0,
+   "raw": {
+    "snow": "4.0",
+    "rrday": "0.2",
+    "tday": "2.0"
+   }
+  },
+  "1991": {
+   "snow_cm": 0,
+   "precip_mm": 0.1,
+   "tmean_c": -0.4,
+   "raw": {
+    "snow": "-1.0",
+    "rrday": "0.1",
+    "tday": "-0.4"
+   }
+  },
+  "1992": {
+   "snow_cm": 0,
+   "precip_mm": 0.0,
+   "tmean_c": 1.7,
+   "raw": {
+    "snow": "-1.0",
+    "rrday": "-1.0",
+    "tday": "1.7"
+   }
+  },
+  "1993": {
+   "snow_cm": 4,
+   "precip_mm": 0.5,
+   "tmean_c": -2.0,
+   "raw": {
+    "snow": "4.0",
+    "rrday": "0.5",
+    "tday": "-2.0"
+   }
+  },
+  "1994": {
+   "snow_cm": 0,
+   "precip_mm": 0.0,
+   "tmean_c": 3.6,
+   "raw": {
+    "snow": "0.0",
+    "rrday": "0.0",
+    "tday": "3.6"
+   }
+  },
+  "1995": {
+   "snow_cm": 12,
+   "precip_mm": 0.0,
+   "tmean_c": -17.9,
+   "raw": {
+    "snow": "12.0",
+    "rrday": "0.0",
+    "tday": "-17.9"
+   }
+  },
+  "1996": {
+   "snow_cm": 10,
+   "precip_mm": 0.3,
+   "tmean_c": -8.6,
+   "raw": {
+    "snow": "10.0",
+    "rrday": "0.3",
+    "tday": "-8.6"
+   }
+  },
+  "1997": {
+   "snow_cm": 1,
+   "precip_mm": 0.1,
+   "tmean_c": -2.2,
+   "raw": {
+    "snow": "1.0",
+    "rrday": "0.1",
+    "tday": "-2.2"
+   }
+  },
+  "1998": {
+   "snow_cm": 1,
+   "precip_mm": 9.4,
+   "tmean_c": -3.2,
+   "raw": {
+    "snow": "1.0",
+    "rrday": "9.4",
+    "tday": "-3.2"
+   }
+  },
+  "1999": {
+   "snow_cm": 1,
+   "precip_mm": 0.8,
+   "tmean_c": 2.8,
+   "raw": {
+    "snow": "1.0",
+    "rrday": "0.8",
+    "tday": "2.8"
+   }
+  },
+  "2000": {
+   "snow_cm": 0,
+   "precip_mm": 0.2,
+   "tmean_c": -3.1,
+   "raw": {
+    "snow": "0.0",
+    "rrday": "0.2",
+    "tday": "-3.1"
+   }
+  },
+  "2001": {
+   "snow_cm": 26,
+   "precip_mm": 1.0,
+   "tmean_c": -7.9,
+   "raw": {
+    "snow": "26.0",
+    "rrday": "1.0",
+    "tday": "-7.9"
+   }
+  },
+  "2002": {
+   "snow_cm": 4,
+   "precip_mm": 0.0,
+   "tmean_c": -11.8,
+   "raw": {
+    "snow": "4.0",
+    "rrday": "-1.0",
+    "tday": "-11.8"
+   }
+  },
+  "2003": {
+   "snow_cm": 24,
+   "precip_mm": 4.5,
+   "tmean_c": -4.0,
+   "raw": {
+    "snow": "24.0",
+    "rrday": "4.5",
+    "tday": "-4.0"
+   }
+  },
+  "2004": {
+   "snow_cm": 8,
+   "precip_mm": 0.1,
+   "tmean_c": -0.1,
+   "raw": {
+    "snow": "8.0",
+    "rrday": "0.1",
+    "tday": "-0.1"
+   }
+  },
+  "2005": {
+   "snow_cm": 1,
+   "precip_mm": 5.2,
+   "tmean_c": 0.6,
+   "raw": {
+    "snow": "1.0",
+    "rrday": "5.2",
+    "tday": "0.6"
+   }
+  },
+  "2006": {
+   "snow_cm": 0,
+   "precip_mm": 0.0,
+   "tmean_c": 4.1,
+   "raw": {
+    "snow": "-1.0",
+    "rrday": "-1.0",
+    "tday": "4.1"
+   }
+  },
+  "2007": {
+   "snow_cm": 0,
+   "precip_mm": 0.0,
+   "tmean_c": 3.5,
+   "raw": {
+    "snow": "-1.0",
+    "rrday": "-1.0",
+    "tday": "3.5"
+   }
+  },
+  "2008": {
+   "snow_cm": 0,
+   "precip_mm": 0.0,
+   "tmean_c": -1.0,
+   "raw": {
+    "snow": "-1.0",
+    "rrday": "-1.0",
+    "tday": "-1.0"
+   }
+  },
+  "2009": {
+   "snow_cm": 17,
+   "precip_mm": 0.0,
+   "tmean_c": -3.5,
+   "raw": {
+    "snow": "17.0",
+    "rrday": "-1.0",
+    "tday": "-3.5"
+   }
+  },
+  "2010": {
+   "snow_cm": 48,
+   "precip_mm": 0.0,
+   "tmean_c": -17.3,
+   "raw": {
+    "snow": "48.0",
+    "rrday": "-1.0",
+    "tday": "-17.3"
+   }
+  },
+  "2011": {
+   "snow_cm": 0,
+   "precip_mm": 5.5,
+   "tmean_c": 3.5,
+   "raw": {
+    "snow": "-1.0",
+    "rrday": "5.5",
+    "tday": "3.5"
+   }
+  },
+  "2012": {
+   "snow_cm": 38,
+   "precip_mm": 3.1,
+   "tmean_c": -9.2,
+   "raw": {
+    "snow": "38.0",
+    "rrday": "3.1",
+    "tday": "-9.2"
+   }
+  },
+  "2013": {
+   "snow_cm": 0,
+   "precip_mm": 7.9,
+   "tmean_c": 4.3,
+   "raw": {
+    "snow": "-1.0",
+    "rrday": "7.9",
+    "tday": "4.3"
+   }
+  },
+  "2014": {
+   "snow_cm": 9,
+   "precip_mm": 4.6,
+   "tmean_c": -4.7,
+   "raw": {
+    "snow": "9.0",
+    "rrday": "4.6",
+    "tday": "-4.7"
+   }
+  },
+  "2015": {
+   "snow_cm": 0,
+   "precip_mm": 1.5,
+   "tmean_c": 5.3,
+   "raw": {
+    "snow": "-1.0",
+    "rrday": "1.5",
+    "tday": "5.3"
+   }
+  },
+  "2016": {
+   "snow_cm": 0,
+   "precip_mm": 4.0,
+   "tmean_c": 3.8,
+   "raw": {
+    "snow": "-1.0",
+    "rrday": "4.0",
+    "tday": "3.8"
+   }
+  },
+  "2017": {
+   "snow_cm": 0,
+   "precip_mm": 0.0,
+   "tmean_c": -0.1,
+   "raw": {
+    "snow": "-1.0",
+    "rrday": "-1.0",
+    "tday": "-0.1"
+   }
+  },
+  "2018": {
+   "snow_cm": 5,
+   "precip_mm": 0.3,
+   "tmean_c": -9.6,
+   "raw": {
+    "snow": "5.0",
+    "rrday": "0.3",
+    "tday": "-9.6"
+   }
+  },
+  "2019": {
+   "snow_cm": 0,
+   "precip_mm": 6.9,
+   "tmean_c": 3.0,
+   "raw": {
+    "snow": "-1.0",
+    "rrday": "6.9",
+    "tday": "3.0"
+   }
+  },
+  "2020": {
+   "snow_cm": 0,
+   "precip_mm": 0.0,
+   "tmean_c": 2.6,
+   "raw": {
+    "snow": "-1.0",
+    "rrday": "-1.0",
+    "tday": "2.6"
+   }
+  },
+  "2021": {
+   "snow_cm": 4,
+   "precip_mm": 0.0,
+   "tmean_c": -10.1,
+   "raw": {
+    "snow": "4.0",
+    "rrday": "-1.0",
+    "tday": "-10.1"
+   }
+  },
+  "2022": {
+   "snow_cm": 3,
+   "precip_mm": 0.0,
+   "tmean_c": -2.3,
+   "raw": {
+    "snow": "3.0",
+    "rrday": "-1.0",
+    "tday": "-2.3"
+   }
+  },
+  "2023": {
+   "snow_cm": 11,
+   "precip_mm": 0.0,
+   "tmean_c": -1.7,
+   "raw": {
+    "snow": "11.0",
+    "rrday": "-1.0",
+    "tday": "-1.7"
+   }
+  },
+  "2024": {
+   "snow_cm": 0,
+   "precip_mm": 0.8,
+   "tmean_c": 2.4,
+   "raw": {
+    "snow": "-1.0",
+    "rrday": "0.8",
+    "tday": "2.4"
+   }
+  },
+  "2025": {
+   "snow_cm": 0,
+   "precip_mm": 0.0,
+   "tmean_c": -0.9,
+   "raw": {
+    "snow": "-1.0",
+    "rrday": "-1.0",
+    "tday": "-0.9"
+   }
+  }
+ }
+}

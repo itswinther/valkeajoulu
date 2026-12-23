@@ -1,0 +1,46 @@
+# Keys and local settings
+.env
+.env.*
+!.env.example
+.dev.vars
+
+# Never published: the raw scan and anything with a private person's contact details
+/scan/
+private/
+*.mp4
+!media/*.mp4
+*.mov
+*.MOV
+*.heic
+*.HEIC
+
+# Large or regenerable: splats, checkpoints, training output, downloaded archive photos, renders
+*.ply
+*.spz
+*.splat
+*.ksplat
+*.sog
+*.rad
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+web/public/splats/
+data/photos/
+outputs/
+renders/
+
+# Dependencies and builds
+node_modules/
+.venv/
+__pycache__/
+dist/
+build/
+.wrangler/
+
+# Test and check output
+verify.log
+test-results/
+playwright-report/
+web/tests/out/
+worker/.wrangler-test/

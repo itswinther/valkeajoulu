@@ -1,0 +1,344 @@
+/* One page, two states, phone first. The scene fills the viewport; one frosted-glass layer sits on it:
+   a centred card before a year (state A), a slim bar at the bottom after (state B). */
+@import "./fonts.css";
+
+:root {
+  /* Type: Fraunces for the question only, Inter for everything else. */
+  --serif: "Fraunces Variable", "Fraunces Fallback", Georgia, serif;
+  --sans: "Inter Variable", "Inter Fallback", Arial, system-ui, sans-serif;
+
+  /* Ink on light glass. The scenes are bright (snow, pale sky, black-and-white photos), so the glass is a pale
+     tint with dark text. Contrast checked over a near-black and a near-white backdrop:
+     --ink at least 7:1 and --muted at least 4.5:1 on the glass over either. */
+  --ink: #0e1726;
+  --muted: #1a2434;
+  --night: #0d1626;
+
+  /* The one signal colour, for focus rings and the caret only (no blue line). */
+  --accent: #1d4fd8;
+
+  /* Glass: one layer on screen at a time, kept small, because blur over a WebGL canvas costs frames on phones. */
+  --glass-tint: rgba(248, 250, 253, 0.56); /* a little more transparent */
+  --glass-tint-solid: rgba(248, 250, 253, 0.92); /* where backdrop-filter is missing */
+  --glass-blur: blur(28px) saturate(1.7);
+  --glass-edge: rgba(255, 255, 255, 0.75); /* the thin light edge: 1 px */
+  --glass-shadow: 0 1px 0 rgba(255, 255, 255, 0.55) inset, 0 24px 60px -18px rgba(6, 12, 26, 0.45), 0 2px 8px rgba(6, 12, 26, 0.12);
+  /* Corners, the Apple way: nested shapes share a centre, so an inner radius is the outer radius minus the gap
+     between them (card 34, gap 10 -> field 24, gap 8 -> button 16), and where the browser can draw it the
+     corner is a continuous curve (corner-shape: squircle) instead of a quarter circle. */
+  --radius-card: 34px;
+  --gap-card: 10px;
+  --radius-field: calc(var(--radius-card) - var(--gap-card));
+  --gap-field: 8px;
+  --radius-go: calc(var(--radius-field) - var(--gap-field));
+  --radius-bar: 26px;
+  --radius-chip: 14px;
+
+  /* Motion: card <-> bar, 420 ms ease-out (none under prefers-reduced-motion; main.js reads this too). */
+  --ease-out: cubic-bezier(0.2, 0.8, 0.2, 1);
+
+  --safe-top: env(safe-area-inset-top, 0px);
+  --safe-bottom: env(safe-area-inset-bottom, 0px);
+  --safe-left: env(safe-area-inset-left, 0px);
+  --safe-right: env(safe-area-inset-right, 0px);
+  --label-gap: 12px; /* the labels' distance from the screen's edge */
+  --bar-h: 0px; /* set by main.js from the bar's height, so the hint sits above it */
+
+  font-family: var(--sans);
+  color: var(--ink);
+  background: var(--night);
+  -webkit-text-size-adjust: 100%;
+}
+* { box-sizing: border-box; }
+html, body { margin: 0; height: 100%; overflow: hidden; }
+body { overscroll-behavior: none; }
+
+.page { position: fixed; inset: 0; }
+
+.scene { position: absolute; inset: 0; }
+.scene canvas { display: block; width: 100%; height: 100%; touch-action: none; cursor: grab; }
+.scene canvas:active { cursor: grabbing; }
+
+/* Labels on the scene itself: small, solid, never under the glass. The scene's label and the note about the 3D view
+   follow each other in the flow, so the note sits under the label however many lines the label takes. */
+.badge {
+  position: relative; z-index: 3; width: fit-content;
+  margin: calc(var(--safe-top) + var(--label-gap)) 0 0 calc(var(--safe-left) + var(--label-gap));
+  padding: 5px 10px; border-radius: 8px;
+  font: 600 12px/1.3 var(--sans); letter-spacing: 0.005em;
+  color: #2a2000; background: rgba(255, 226, 140, 0.94);
+}
+/* An era scene's label: which archive photo the scene was rebuilt from (not a warning, so not yellow). */
+.badge.era {
+  max-width: calc(100% - var(--safe-left) - var(--safe-right, 0px) - 24px);
+  font-weight: 500; color: #f4f6fb; background: rgba(9, 15, 28, 0.66);
+}
+.hint {
+  position: absolute; z-index: 3; left: 50%; margin: 0;
+  bottom: calc(var(--safe-bottom) + 20px);
+  transform: translateX(-50%); white-space: nowrap;
+  padding: 7px 14px; border-radius: 999px;
+  font: 500 13px/1.3 var(--sans); color: #f4f6fb; background: rgba(9, 15, 28, 0.66);
+  pointer-events: none; transition: opacity 1.2s ease; /* no glide on bottom: under load the glide lagged and the hint sat on the bar */
+}
+.page[data-state="answer"] .hint { bottom: calc(var(--safe-bottom) + var(--bar-h) + 24px); }
+.hint.used { opacity: 0.35; }
+
+/* The stage follows the visual viewport (main.js), so the card stays above a phone's keyboard. */
+.stage {
+  position: fixed; z-index: 2; left: 0; top: 0; width: 100%;
+  height: 100vh; height: 100dvh;
+  display: grid; place-items: center;
+  padding: calc(var(--safe-top) + 52px) calc(var(--safe-right) + 16px) calc(var(--safe-bottom) + 64px) calc(var(--safe-left) + 16px);
+  pointer-events: none;
+}
+.stage[data-state="answer"] {
+  align-items: end;
+  padding: 0 calc(var(--safe-right) + 10px) calc(var(--safe-bottom) + 10px) calc(var(--safe-left) + 10px);
+}
+
+/* The card on a portrait screen sits below the middle (the free height is split 2 above to 1 below), so the
+   Cathedral's dome stays clear above it. With a keyboard up there is no free height, and the card fills the stage. */
+@media (max-aspect-ratio: 1/1) {
+  .stage[data-state="ask"] { display: flex; flex-direction: column; align-items: center; }
+  .stage[data-state="ask"]::before { content: ""; flex: 2 1 0; }
+  .stage[data-state="ask"]::after { content: ""; flex: 1 1 0; }
+  .stage[data-state="ask"] .glass { flex: 0 1 auto; min-height: 0; }
+}
+
+.glass {
+  position: relative;
+  pointer-events: auto;
+  background: var(--glass-tint);
+  -webkit-backdrop-filter: var(--glass-blur);
+  backdrop-filter: var(--glass-blur);
+  border: 1px solid var(--glass-edge);
+  box-shadow: var(--glass-shadow);
+  border-radius: var(--radius-card);
+  container-type: inline-size;
+  will-change: transform;
+}
+@supports not ((backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px))) {
+  .glass { background: var(--glass-tint-solid); }
+}
+/* While the card turns into the bar (or back), no blur: the flat fill above, so no frame waits for the blur of the
+   canvas under a moving card. main.js sets .moving for the length of the move. */
+.glass.moving { -webkit-backdrop-filter: none; backdrop-filter: none; } /* its own tint stays, so it never turns white on the way */
+/* A link straight to a year: the glass stays out of the first paint until the answer is ready (the poster is the
+   whole first picture), then appears in its final place with the card's fade. Set by /year-link.js in <head>;
+   shown by main.js, or by that file's own timer if the main script never runs. Opacity only: nothing moves. */
+html[data-year-link="wait"] .glass { display: none; }
+html[data-year-link="shown"] .glass { animation: glass-in 0.42s ease-out; }
+@keyframes glass-in { from { opacity: 0; } to { opacity: 1; } }
+
+/* State A: the card. */
+.stage[data-state="ask"] .glass {
+  width: min(100%, 560px);
+  max-height: 100%; overflow: auto;
+  padding: var(--gap-card);
+}
+.ask { margin: 0; }
+h1 {
+  margin: 0; padding: clamp(16px, 6cqi, 32px) clamp(12px, 4cqi, 30px) clamp(18px, 6cqi, 30px);
+  font-family: var(--serif); font-weight: 420; font-optical-sizing: auto;
+  font-size: clamp(1.7rem, 8.6cqi, 2.9rem); line-height: 1.06; letter-spacing: -0.018em;
+  text-wrap: balance; hyphens: manual; overflow-wrap: break-word;
+}
+/* The label is read by screen readers only: the question above already says what to type. */
+.ask label { position: absolute; width: 1px; height: 1px; margin: -1px; padding: 0; overflow: hidden; clip-path: inset(50%); white-space: nowrap; border: 0; }
+.field {
+  display: flex; align-items: center; gap: 12px;
+  padding: var(--gap-field) var(--gap-field) var(--gap-field) clamp(12px, 4cqi, 30px);
+  background: rgba(255, 255, 255, 0.36); border-radius: var(--radius-field);
+  box-shadow: 0 0 0 1px rgba(255, 255, 255, 0.5) inset, 0 1px 2px rgba(6, 12, 26, 0.06);
+  transition: background 0.2s ease, box-shadow 0.2s ease;
+}
+#year {
+  flex: 1; min-width: 0; min-height: 56px; padding: 0; margin: 0;
+  font: 600 clamp(2.6rem, 15cqi, 3.6rem)/1 var(--sans);
+  font-variant-numeric: tabular-nums; letter-spacing: 0.04em;
+  color: var(--ink); background: transparent; border: 0; border-radius: 0;
+  caret-color: var(--accent);
+}
+#year::placeholder { color: rgba(14, 23, 38, 0.22); font-weight: 500; }
+#year:focus { outline: none; }
+.field:focus-within { background: rgba(255, 255, 255, 0.5); box-shadow: 0 0 0 1px rgba(255, 255, 255, 0.8) inset, 0 1px 2px rgba(6, 12, 26, 0.06); }
+/* The arrow: one state, always ready to tap (with the field empty it puts the caret in the field). A solid ink tile with a bright glyph, a light 1 px edge and a soft drop so it reads as a raised key on
+   the pale well, never as a greyed-out control; it nudges on hover and sinks when pressed.
+   A flat fill, no gradient: a rounded gradient tile made Edge on Windows compile a GPU shader the first time the card
+   moved (0.5 s with no frame). */
+.go {
+  flex: none; display: grid; place-items: center; width: 56px; height: 56px; padding: 0;
+  color: #ffffff; background: #162238; border: 0;
+  border-radius: var(--radius-go); cursor: pointer;
+  box-shadow: 0 0 0 1px rgba(255, 255, 255, 0.9), 0 1px 0 rgba(255, 255, 255, 0.22) inset, 0 8px 18px -6px rgba(6, 12, 26, 0.6), 0 2px 4px rgba(6, 12, 26, 0.22);
+  transition: transform 0.2s var(--ease-out), box-shadow 0.2s ease, background 0.2s ease;
+  -webkit-tap-highlight-color: transparent;
+}
+.go svg { transition: transform 0.25s var(--ease-out); }
+.go:hover { background: #1f2d47; }
+.go:hover svg, .go:focus-visible svg { transform: translateX(3px); }
+.go:active { transform: scale(0.93); background: var(--ink); box-shadow: 0 0 0 1px rgba(255, 255, 255, 0.9), 0 1px 2px rgba(6, 12, 26, 0.4) inset, 0 2px 6px -2px rgba(6, 12, 26, 0.5); }
+.go:focus-visible, .back:focus-visible, .sources summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+.message { margin: 10px 0 4px; padding: 0 clamp(12px, 4cqi, 30px); font: 500 14px/1.4 var(--sans); color: var(--ink); }
+
+/* State B: the bar. Phone: the year (the way back), Share and Sources on top, the answer and the fact below. */
+.stage[data-state="answer"] .glass {
+  width: min(100%, 860px);
+  padding: 8px 16px 12px 8px;
+  border-radius: var(--radius-bar);
+}
+@supports (corner-shape: squircle) {
+  .glass, .field, .go, .back { corner-shape: squircle; }
+  :root { --radius-card: 44px; --radius-bar: 34px; --radius-chip: 18px; }
+}
+.answer {
+  display: grid; grid-template-columns: auto auto 1fr; column-gap: 8px;
+  grid-template-areas: "back share sources" "text text text" "list list list";
+  align-items: center;
+}
+.answer[hidden], .ask[hidden] { display: none; }
+.back {
+  grid-area: back; justify-self: start;
+  display: inline-flex; align-items: center; gap: 6px; min-height: 44px; padding: 0 10px 0 12px;
+  font: 650 22px/1 var(--sans); font-variant-numeric: tabular-nums; letter-spacing: 0.02em;
+  color: var(--ink); background: rgba(255, 255, 255, 0.36); border: 0; border-radius: var(--radius-chip); cursor: pointer;
+  box-shadow: 0 0 0 1px rgba(255, 255, 255, 0.5) inset;
+  transition: background 0.2s ease;
+}
+.back:hover { background: rgba(255, 255, 255, 0.55); }
+/* Share: a quiet chip beside the year, labelled in words. */
+.share {
+  grid-area: share; justify-self: start;
+  min-height: 44px; padding: 0 12px;
+  font: 500 13px/1 var(--sans); color: var(--ink); white-space: nowrap;
+  background: rgba(255, 255, 255, 0.22); border: 0; border-radius: var(--radius-chip); cursor: pointer;
+  box-shadow: 0 0 0 1px rgba(255, 255, 255, 0.5) inset;
+  transition: background 0.2s ease;
+}
+.share:hover { background: rgba(255, 255, 255, 0.5); }
+.share:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+/* What the share button did (link copied, or the address to copy by hand): a small solid line over the bar's
+   top edge, out of the flow, so nothing on screen moves when it comes and goes. */
+.share-status {
+  position: absolute; right: 8px; bottom: calc(100% + 8px); z-index: 1; margin: 0;
+  max-width: calc(100% - 16px); padding: 6px 12px; border-radius: 10px;
+  font: 500 13px/1.35 var(--sans); color: #f4f6fb; background: rgba(9, 15, 28, 0.82);
+  visibility: hidden; opacity: 0; pointer-events: none; transition: opacity 0.2s ease, visibility 0s linear 0.2s;
+}
+.share-status.shown { visibility: visible; opacity: 1; pointer-events: auto; transition: opacity 0.2s ease; }
+.sr-only { position: absolute; width: 1px; height: 1px; margin: -1px; padding: 0; overflow: hidden; clip-path: inset(50%); white-space: nowrap; border: 0; }
+.share-status.address { -webkit-user-select: all; user-select: all; overflow-wrap: anywhere; cursor: text; }
+.page.sharing .hint { opacity: 0; transition-duration: 0.2s; }
+.back svg { opacity: 0.7; }
+.answer-text { grid-area: text; min-width: 0; padding-left: 8px; margin-top: 6px; }
+/* The answer to the question, read first: yes, no, or neither (FMI's raw 0); absent without a measurement. */
+.verdict { margin: 0 0 2px; font: 650 clamp(17px, 5cqi, 21px)/1.25 var(--sans); color: var(--ink); text-wrap: balance; }
+.fact { margin: 0; font: 600 clamp(16px, 4.6cqi, 19px)/1.3 var(--sans); font-variant-numeric: tabular-nums; }
+.fact span { white-space: nowrap; }
+.fact span.long { white-space: normal; }
+.sample { margin: 2px 0 0; font: 400 12.5px/1.35 var(--sans); color: var(--muted); }
+.sample { color: #4a2800; font-weight: 600; }
+/* The year's sentence, written by AI, and its label in the same block: always visible together, never a tooltip.
+   Inter like everything but the question; the label is quieter but keeps the secondary text's contrast. */
+.note { margin: 4px 0 0; font: 500 14px/1.38 var(--sans); color: var(--ink); text-wrap: balance; }
+.caption { margin: 6px 0 0; max-width: 62ch; font: 400 14px/1.38 var(--sans); color: var(--ink); text-wrap: pretty; }
+.caption-label { font-size: 12px; font-weight: 500; color: var(--muted); }
+/* Sources: a <details>. Closed, its summary sits at the bar's edge; open, it takes a full-width row below. */
+.sources { grid-area: sources; justify-self: end; min-width: 0; }
+.sources[open] { grid-area: list; justify-self: stretch; }
+.sources summary {
+  list-style: none; width: max-content; margin-left: auto;
+  display: flex; align-items: center; min-height: 44px; padding: 0 2px;
+  font: 500 13px/1 var(--sans); color: var(--ink); cursor: pointer;
+  text-decoration: underline; text-decoration-color: rgba(14, 23, 38, 0.35); text-underline-offset: 3px;
+}
+.sources summary::-webkit-details-marker { display: none; }
+.sources ul {
+  margin: 2px 0 2px; padding: 8px 0 0 16px; max-height: 38vh; overflow: auto;
+  border-top: 1px solid rgba(14, 23, 38, 0.12);
+  font: 400 12.5px/1.45 var(--sans); color: var(--muted);
+}
+.sources li + li { margin-top: 4px; }
+.sources a { color: var(--ink); text-underline-offset: 2px; }
+/* The scene's museum photo in Sources: its box is reserved from the row's width and height (aspect-ratio, set by
+   the script), so the picture arriving moves nothing; the credit and the dates sit under it. */
+.sources li.photo { list-style: none; margin-left: -16px; padding: 4px 0 2px; }
+.photo-open {
+  display: block; width: min(100%, 240px); max-height: 30vh; padding: 0; margin: 0 0 6px;
+  border: 0; border-radius: 8px; overflow: hidden; cursor: zoom-in; background: rgba(14, 23, 38, 0.08);
+}
+.photo-open img { display: block; width: 100%; height: 100%; object-fit: contain; }
+.photo-open:focus-visible, .photo-close:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+.photo-credit, .photo-date { display: block; }
+/* The photo larger, over everything (a modal <dialog> is in the top layer, above the glass). */
+.photo-view {
+  max-width: 100vw; max-height: 100dvh; padding: 0; border: 0; background: transparent; overflow: visible;
+  cursor: zoom-out;
+}
+.photo-view::backdrop { background: rgba(6, 12, 26, 0.88); }
+.photo-view img { display: block; width: min(96vw, 1200px); height: auto; max-height: calc(100dvh - 96px); object-fit: contain; border-radius: 6px; }
+.photo-close {
+  display: block; margin: 12px auto 0; min-height: 44px; padding: 0 18px;
+  font: 500 14px/1 var(--sans); color: #f4f6fb; background: rgba(255, 255, 255, 0.14);
+  border: 0; border-radius: var(--radius-chip); cursor: pointer; box-shadow: 0 0 0 1px rgba(255, 255, 255, 0.4) inset;
+}
+
+@media (min-width: 720px) {
+  .stage[data-state="answer"] { padding-bottom: calc(var(--safe-bottom) + 18px); }
+  .stage[data-state="answer"] .glass { padding: 10px 22px 10px 18px; }
+  .answer { grid-template-columns: auto 1fr auto auto; column-gap: 20px; grid-template-areas: "back text share sources" "list list list list"; }
+  .back { font-size: 24px; }
+  .answer-text { margin-top: 0; padding-left: 0; }
+  :root { --label-gap: 20px; }
+}
+
+/* A phone on its side: the question smaller, so the year field is whole, also above a keyboard. */
+@media (max-height: 480px) and (min-aspect-ratio: 1/1) {
+  .stage[data-state="ask"] { padding-top: calc(var(--safe-top) + 10px); padding-bottom: calc(var(--safe-bottom) + 10px); }
+  .stage[data-state="ask"] h1 { padding-top: 8px; padding-bottom: 8px; font-size: 1.35rem; }
+  .stage[data-state="ask"] .field { padding-top: 4px; padding-bottom: 4px; }
+  #year { min-height: 48px; font-size: 2.2rem; }
+  .go { width: 48px; height: 48px; }
+}
+
+/* The poster: a picture of the scene's view, in the first paint, above the canvas until the scene has drawn.
+   Cropped like the 3D camera crops the view (object-fit: cover, centred), so the take-over does not jump. */
+.poster {
+  position: absolute; inset: 0; z-index: 1; display: block;
+  background: var(--night); pointer-events: none;
+  transition: opacity 0.42s var(--ease-out);
+}
+.poster img { display: block; width: 100%; height: 100%; object-fit: cover; object-position: 50% 50%; }
+.poster.gone { opacity: 0; }
+/* When the 3D view is not available: the year's lying snow over the poster (poster-snow.js), cropped the same way. */
+.poster-snow {
+  position: absolute; inset: 0; z-index: 1; display: block; width: 100%; height: 100%;
+  object-fit: cover; object-position: 50% 50%; pointer-events: none;
+  opacity: 0; transition: opacity 0.6s ease;
+}
+.poster-snow.shown { opacity: 1; }
+
+/* The one line shown when the 3D view cannot start: solid, small, under the scene's label. */
+.scene-note {
+  position: relative; z-index: 3; width: fit-content; max-width: calc(100% - var(--safe-left) - var(--safe-right) - 2 * var(--label-gap));
+  margin: 6px 0 0 calc(var(--safe-left) + var(--label-gap));
+  padding: 5px 10px; border-radius: 8px;
+  font: 500 12.5px/1.35 var(--sans); color: #f4f6fb; background: rgba(9, 15, 28, 0.72);
+}
+.scene-note[hidden] { display: none; }
+.badge[hidden] + .scene-note { margin-top: calc(var(--safe-top) + var(--label-gap)); }
+
+/* While the scene streams: a thin line along the glass's lower edge (the accent on a thin mark only). */
+.progress {
+  position: absolute; left: 28px; right: 28px; bottom: 0; height: 2px; border-radius: 1px;
+  background: var(--accent); opacity: 0.5; pointer-events: none;
+  transform-origin: 0 50%; transform: scaleX(0.02);
+  transition: transform 0.3s linear, opacity 0.5s ease;
+}
+.progress.done { opacity: 0; }
+
+@media (prefers-reduced-motion: reduce) {
+  .hint, .go, .go svg, .poster, .poster-snow, .progress, .share-status { transition: none; }
+  html[data-year-link="shown"] .glass { animation: none; }
+}

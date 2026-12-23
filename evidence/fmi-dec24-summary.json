@@ -1,0 +1,34 @@
+{
+ "command": "python pipeline/fetch_fmi.py",
+ "fetched_at": "2026-12-19T18:16:32Z",
+ "machine": "Windows 10, AMD64",
+ "station_fmisid": 100971,
+ "years_requested": [
+  1844,
+  2025
+ ],
+ "requests": 182,
+ "accepted_years": [
+  1911,
+  2025
+ ],
+ "deepest_snow_cm": 63,
+ "deepest_snow_year": 1915,
+ "first_year_with_snow_depth": 1892,
+ "first_year_with_precipitation": 1844,
+ "first_year_with_mean_temperature": 1882,
+ "years_with_snow_depth": 125,
+ "years_with_precipitation": 182,
+ "years_with_mean_temperature": 144,
+ "years_without_snow_depth_after_first": [
+  1900,
+  1903,
+  1904,
+  1905,
+  1906,
+  1907,
+  1908,
+  1909,
+  1910
+ ]
+}

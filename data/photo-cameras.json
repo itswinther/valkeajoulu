@@ -1,0 +1,1104 @@
+{
+ "schema": "photo-cameras/1",
+ "scan": "senate-2day (Monday's and Tuesday's walks in one model; variants v-both and v-tue share the frame)",
+ "transform": {
+  "scale": 2.978638553300029,
+  "rotation": [
+   [
+    0.2970511123450036,
+    0.3313733580119116,
+    0.8955179139774401
+   ],
+   [
+    -0.03164994763277091,
+    -0.9339187261057039,
+    0.3560815831294047
+   ],
+   [
+    0.9543368993544358,
+    -0.13411752543575425,
+    -0.2669336470015559
+   ]
+  ],
+  "translation": [
+   23.152372667239092,
+   1.4913554894554204,
+   19.83294573832866
+  ]
+ },
+ "about": "Where each museum photo was taken from, in the page's frame (metres, +y up). The camera looks down its own -z with +y up, as in three.js. fov_y_deg, width and height are of the full, uncropped photo; the optical centre is its middle. near_m: loose splats hang in front of many of these cameras, which stood off the walk; with the near clipping plane this many metres ahead they are gone and the buildings stand free. shifted, only where the photo was plainly made with a raised or slid lens (a view camera): a second, closer camera whose optical centre is optical_centre, in pixels of the full photo from its top left, with its own verdict. In three.js, after updateProjectionMatrix: projectionMatrix.elements[8] = 1 - 2 * ox / width, elements[9] = 2 * oy / height - 1. verdict, by eye: right (dome, pediment, statue or cornice within about 1.5 % of the picture's width), near, no. verdict_by_scan, only where it matters: some scans do not show the houses on the south side. Made by pipeline/place_photos.py.",
+ "made_at": "2026-12-22T16:13:49+02:00",
+ "photos": {
+  "hkm.da0a6a74-ebe4-440b-a6db-bc2defe1dc9c": {
+   "position": [
+    -29.4663,
+    1.8583,
+    -56.7805
+   ],
+   "quaternion": [
+    0.0446386,
+    -0.8070072,
+    0.0765976,
+    0.583849
+   ],
+   "fov_y_deg": 25.8271,
+   "width": 3000,
+   "height": 1984,
+   "verdict": "right",
+   "inliers": 3943,
+   "rms_px": 1.76,
+   "how": "rays, then the scan's own depth",
+   "note": "",
+   "near_m": 35
+  },
+  "hkm.F436F46A-D819-4C11-8659-AFA33B25CCC6": {
+   "position": [
+    15.445,
+    7.5219,
+    109.0501
+   ],
+   "quaternion": [
+    0.0623786,
+    -0.3967548,
+    0.024166,
+    0.9154838
+   ],
+   "fov_y_deg": 31.3321,
+   "width": 1920,
+   "height": 1276,
+   "verdict": "right",
+   "inliers": 3084,
+   "rms_px": 2.76,
+   "how": "rays",
+   "note": "",
+   "near_m": 70,
+   "shifted": {
+    "position": [
+     15.5627,
+     7.5674,
+     109.0001
+    ],
+    "quaternion": [
+     0.0470384,
+     -0.3949345,
+     0.0174071,
+     0.9173391
+    ],
+    "fov_y_deg": 31.3446,
+    "rms_px": 1.0,
+    "verdict": "right",
+    "optical_centre": [
+     950.1,
+     714.3
+    ]
+   }
+  },
+  "hkm.7F8B922F-E08F-4E2F-A157-0E379193A82E": {
+   "position": [
+    33.1993,
+    1.078,
+    90.9535
+   ],
+   "quaternion": [
+    0.0883144,
+    -0.3477691,
+    0.0434462,
+    0.9324
+   ],
+   "fov_y_deg": 38.1197,
+   "width": 1910,
+   "height": 1920,
+   "verdict": "right",
+   "inliers": 2397,
+   "rms_px": 1.37,
+   "how": "rays, then the scan's own depth",
+   "note": "",
+   "near_m": 1
+  },
+  "hkm.AA59E019-834D-40F5-A8D6-4F965830BB58": {
+   "position": [
+    -14.6657,
+    1.5042,
+    39.5312
+   ],
+   "quaternion": [
+    0.1048286,
+    -0.5979604,
+    0.0520217,
+    0.7929363
+   ],
+   "fov_y_deg": 33.3734,
+   "width": 1920,
+   "height": 1274,
+   "verdict": "right",
+   "inliers": 2057,
+   "rms_px": 2.26,
+   "how": "rays, then the scan's own depth",
+   "note": "",
+   "near_m": 1
+  },
+  "hkm.F13E4125-4646-43BB-B09B-630752147D4D": {
+   "position": [
+    7.2844,
+    0.7221,
+    112.879
+   ],
+   "quaternion": [
+    0.0663954,
+    -0.3895259,
+    0.0324622,
+    0.9180454
+   ],
+   "fov_y_deg": 38.2901,
+   "width": 1437,
+   "height": 1920,
+   "verdict": "right",
+   "inliers": 1955,
+   "rms_px": 2.53,
+   "how": "rays, then the scan's own depth",
+   "note": "",
+   "near_m": 1,
+   "shifted": {
+    "position": [
+     9.1945,
+     0.9391,
+     110.9967
+    ],
+    "quaternion": [
+     0.0188535,
+     -0.3845283,
+     0.0130124,
+     0.9228289
+    ],
+    "fov_y_deg": 39.2353,
+    "rms_px": 0.98,
+    "verdict": "right",
+    "optical_centre": [
+     681.6,
+     1242.1
+    ]
+   }
+  },
+  "hkm.2F8D57DB-9563-4D62-934D-26CD1F4AFDFA": {
+   "position": [
+    -53.2047,
+    1.7299,
+    -50.5037
+   ],
+   "quaternion": [
+    0.0438104,
+    -0.7861257,
+    0.0494276,
+    0.6145274
+   ],
+   "fov_y_deg": 49.0609,
+   "width": 1268,
+   "height": 1920,
+   "verdict": "right",
+   "inliers": 1316,
+   "rms_px": 0.92,
+   "how": "rays, then the scan's own depth",
+   "note": "",
+   "near_m": 35
+  },
+  "hkm.32A64B29-F7AF-40F0-9C38-C4FFA38F1F5D": {
+   "position": [
+    -10.8812,
+    0.7092,
+    42.5673
+   ],
+   "quaternion": [
+    0.0510728,
+    -0.5743372,
+    0.0413695,
+    0.815976
+   ],
+   "fov_y_deg": 34.1419,
+   "width": 1920,
+   "height": 1479,
+   "verdict": "right",
+   "inliers": 2108,
+   "rms_px": 4.4,
+   "how": "rays, then the scan's own depth",
+   "note": "",
+   "near_m": 1,
+   "shifted": {
+    "position": [
+     -8.5175,
+     0.8772,
+     41.6356
+    ],
+    "quaternion": [
+     -0.0051369,
+     -0.5658098,
+     0.0016828,
+     0.8245181
+    ],
+    "fov_y_deg": 35.7661,
+    "rms_px": 1.29,
+    "verdict": "right",
+    "optical_centre": [
+     903.0,
+     1061.9
+    ]
+   }
+  },
+  "hkm.60776C7E-919B-458F-95D4-92D8139D8472": {
+   "position": [
+    -67.5371,
+    19.0844,
+    -50.9091
+   ],
+   "quaternion": [
+    -0.0127279,
+    -0.8144031,
+    0.0077449,
+    0.5801083
+   ],
+   "fov_y_deg": 38.2364,
+   "width": 1920,
+   "height": 1240,
+   "verdict": "right",
+   "inliers": 1454,
+   "rms_px": 0.96,
+   "how": "rays, then the scan's own depth",
+   "note": "",
+   "near_m": 35
+  },
+  "hkm.5E4D7196-A8B5-44A3-B17A-FBDA95F5C7EB": {
+   "position": [
+    -2.353,
+    1.133,
+    15.5977
+   ],
+   "quaternion": [
+    0.0472614,
+    -0.7275296,
+    0.0505413,
+    0.6825779
+   ],
+   "fov_y_deg": 45.2521,
+   "width": 1402,
+   "height": 1920,
+   "verdict": "right",
+   "inliers": 2703,
+   "rms_px": 5.08,
+   "how": "rays",
+   "note": "dome about 1.1 % high with the plain camera, on the spot with the shifted one",
+   "near_m": 1,
+   "shifted": {
+    "position": [
+     -0.3427,
+     1.2605,
+     15.5215
+    ],
+    "quaternion": [
+     0.0031578,
+     -0.7449669,
+     0.0115648,
+     0.6669937
+    ],
+    "fov_y_deg": 48.2212,
+    "rms_px": 1.93,
+    "verdict": "right",
+    "optical_centre": [
+     782.8,
+     1224.5
+    ]
+   }
+  },
+  "hkm.651AFDE8-E45B-4DDF-A870-1726AE0FE6F0": {
+   "position": [
+    -42.0822,
+    2.1802,
+    1.0432
+   ],
+   "quaternion": [
+    0.0109597,
+    -0.7117048,
+    0.0190515,
+    0.7021348
+   ],
+   "fov_y_deg": 39.0741,
+   "width": 1391,
+   "height": 1920,
+   "verdict": "right",
+   "inliers": 2606,
+   "rms_px": 1.71,
+   "how": "rays, then the scan's own depth",
+   "note": "",
+   "near_m": 8
+  },
+  "hkm.3388816E-4D08-450D-8A19-3ABEAB954CB1": {
+   "position": [
+    -18.8796,
+    9.9514,
+    38.7131
+   ],
+   "quaternion": [
+    0.0154023,
+    -0.3237416,
+    0.0017571,
+    0.9460185
+   ],
+   "fov_y_deg": 33.191,
+   "width": 1920,
+   "height": 1399,
+   "verdict": "no",
+   "inliers": 1397,
+   "rms_px": 4.85,
+   "how": "rays, then the scan's own depth",
+   "note": "pavilion fits; the Government Palace and the ground are rough in the scan; not used: a gap between the houses and loose pieces above them in the cleared scan",
+   "near_m": 1,
+   "shifted": {
+    "position": [
+     -20.6595,
+     9.2703,
+     42.5033
+    ],
+    "quaternion": [
+     0.1161871,
+     -0.3099712,
+     0.0345401,
+     0.9429875
+    ],
+    "fov_y_deg": 33.0145,
+    "rms_px": 2.66,
+    "verdict": "no",
+    "optical_centre": [
+     916.3,
+     199.3
+    ]
+   }
+  },
+  "hkm.53A1889A-972E-4B1F-B275-8A88E5407B09": {
+   "position": [
+    19.8906,
+    1.423,
+    0.2246
+   ],
+   "quaternion": [
+    0.0021982,
+    -0.9902834,
+    0.0496567,
+    0.1298778
+   ],
+   "fov_y_deg": 49.0597,
+   "width": 1352,
+   "height": 1920,
+   "verdict": "no",
+   "inliers": 1013,
+   "rms_px": 1.05,
+   "how": "rays, then the scan's own depth",
+   "note": "; not used: this view looks at the south side, which the cleared scan has only as fragments",
+   "near_m": 1
+  },
+  "hkm.CABC9583-7885-4E13-8F15-15FCD4E36AE7": {
+   "position": [
+    17.3743,
+    1.3544,
+    13.3654
+   ],
+   "quaternion": [
+    0.1451449,
+    -0.657346,
+    0.1274027,
+    0.7284214
+   ],
+   "fov_y_deg": 39.7779,
+   "width": 1920,
+   "height": 1916,
+   "verdict": "right",
+   "inliers": 1505,
+   "rms_px": 1.17,
+   "how": "rays, then the scan's own depth",
+   "note": "Cathedral fits; the lamp nearest the camera is about 3 % off and blurred in the scan",
+   "near_m": 8
+  },
+  "hkm.6E249357-A176-485D-AF84-83A860CC94F0": {
+   "position": [
+    7.3851,
+    2.9602,
+    27.2959
+   ],
+   "quaternion": [
+    0.0762978,
+    -0.6075105,
+    0.0655956,
+    0.787913
+   ],
+   "fov_y_deg": 40.3986,
+   "width": 1920,
+   "height": 1918,
+   "verdict": "right",
+   "inliers": 1426,
+   "rms_px": 2.0,
+   "how": "rays, then the scan's own depth",
+   "note": "",
+   "near_m": 1
+  },
+  "hkm.52676B6A-981F-4870-98A4-DBECA835F630": {
+   "position": [
+    19.855,
+    1.5834,
+    23.9281
+   ],
+   "quaternion": [
+    0.058294,
+    -0.6044281,
+    0.0604661,
+    0.7922199
+   ],
+   "fov_y_deg": 60.2694,
+   "width": 1400,
+   "height": 1920,
+   "verdict": "right",
+   "inliers": 962,
+   "rms_px": 5.0,
+   "how": "rays, then the scan's own depth",
+   "note": "dome about 1.1 % off with the plain camera; the lamp beside the camera is several % off",
+   "near_m": 1,
+   "shifted": {
+    "position": [
+     20.1591,
+     1.5594,
+     23.9481
+    ],
+    "quaternion": [
+     -0.0023546,
+     -0.6075946,
+     0.003031,
+     0.794238
+    ],
+    "fov_y_deg": 62.9106,
+    "rms_px": 1.72,
+    "verdict": "right",
+    "optical_centre": [
+     714.3,
+     1229.4
+    ]
+   }
+  },
+  "hkm.06B8B6C2-2BAF-43D3-9BCF-4C70902D5F97": {
+   "position": [
+    -19.4518,
+    1.7021,
+    -44.4979
+   ],
+   "quaternion": [
+    0.0011069,
+    -0.7627858,
+    -0.0113216,
+    0.6465512
+   ],
+   "fov_y_deg": 54.4514,
+   "width": 1256,
+   "height": 1920,
+   "verdict": "right",
+   "inliers": 2661,
+   "rms_px": 1.13,
+   "how": "rays, then the scan's own depth",
+   "note": "",
+   "near_m": 1
+  },
+  "hkm.1268843D-C65B-4D10-AE9A-F85EA1EF54E4": {
+   "position": [
+    94.5286,
+    10.8826,
+    36.8254
+   ],
+   "quaternion": [
+    -0.0319322,
+    0.440821,
+    -0.0003597,
+    0.8970268
+   ],
+   "fov_y_deg": 48.7901,
+   "width": 1920,
+   "height": 1383,
+   "verdict": "right",
+   "inliers": 1440,
+   "rms_px": 2.5,
+   "how": "rays",
+   "note": "Government Palace fits; the south side is rough in the scan",
+   "near_m": 1,
+   "way": [
+    0.3,
+    0.0,
+    -0.96
+   ]
+  },
+  "hkm.14CFF3F9-4B57-4528-A6DB-F10C20097FD1": {
+   "position": [
+    3.5745,
+    4.1008,
+    -64.0208
+   ],
+   "quaternion": [
+    -0.0157879,
+    -0.8757896,
+    0.000824,
+    0.4824341
+   ],
+   "fov_y_deg": 56.8235,
+   "width": 1918,
+   "height": 1920,
+   "verdict": "right",
+   "inliers": 2909,
+   "rms_px": 1.17,
+   "how": "rays, then the scan's own depth",
+   "note": "",
+   "near_m": 10
+  },
+  "hkm.44672F17-3330-496B-B461-8D036C0FDC02": {
+   "position": [
+    15.1563,
+    0.9992,
+    25.0325
+   ],
+   "quaternion": [
+    0.0883186,
+    -0.602825,
+    0.0790333,
+    0.7890219
+   ],
+   "fov_y_deg": 41.1061,
+   "width": 1843,
+   "height": 1920,
+   "verdict": "right",
+   "inliers": 1432,
+   "rms_px": 3.98,
+   "how": "rays, then the scan's own depth",
+   "note": "statue and dome fit; the lamp nearest the camera is about 4 % off",
+   "near_m": 1
+  },
+  "hkm.72ac8753-d471-4dfb-9d37-6e29f377cdaf": {
+   "position": [
+    -54.4619,
+    1.6739,
+    -47.1894
+   ],
+   "quaternion": [
+    0.036939,
+    -0.8065836,
+    0.0637174,
+    0.5865139
+   ],
+   "fov_y_deg": 28.5737,
+   "width": 3000,
+   "height": 1934,
+   "verdict": "right",
+   "inliers": 1982,
+   "rms_px": 3.09,
+   "how": "rays, then the scan's own depth",
+   "note": "",
+   "near_m": 15
+  },
+  "hkm.8366660B-B65E-4D30-960D-4480313A73AD": {
+   "position": [
+    -3.894,
+    1.2279,
+    17.7565
+   ],
+   "quaternion": [
+    0.0054512,
+    -0.6451154,
+    0.0144029,
+    0.76393
+   ],
+   "fov_y_deg": 63.4298,
+   "width": 1920,
+   "height": 1278,
+   "verdict": "right",
+   "inliers": 448,
+   "rms_px": 0.6,
+   "how": "rays, then the scan's own depth",
+   "note": "Cathedral fits; it is small in the picture, the stalls and the carousel are the photo's own",
+   "near_m": 1
+  },
+  "hkm.729FD5A4-7745-4E25-8129-B254524E1E2C": {
+   "position": [
+    -0.5268,
+    0.7209,
+    0.1114
+   ],
+   "quaternion": [
+    0.0882822,
+    -0.6934848,
+    0.0873608,
+    0.7096853
+   ],
+   "fov_y_deg": 30.8577,
+   "width": 1920,
+   "height": 1280,
+   "verdict": "right",
+   "inliers": 3996,
+   "rms_px": 2.7,
+   "how": "rays, then the scan's own depth",
+   "note": "",
+   "near_m": 1,
+   "shifted": {
+    "position": [
+     3.7993,
+     1.3127,
+     0.0006
+    ],
+    "quaternion": [
+     0.0521189,
+     -0.6971225,
+     0.0522511,
+     0.7131435
+    ],
+    "fov_y_deg": 32.1,
+    "rms_px": 1.12,
+    "verdict": "right",
+    "optical_centre": [
+     961.0,
+     877.6
+    ]
+   }
+  },
+  "hkm.c98feab1-6209-4ad2-aeb4-8319b7de9132": {
+   "position": [
+    52.9543,
+    1.7544,
+    4.4861
+   ],
+   "quaternion": [
+    0.1149079,
+    -0.6436577,
+    0.0808492,
+    0.7523061
+   ],
+   "fov_y_deg": 52.712,
+   "width": 3000,
+   "height": 2250,
+   "verdict": "right",
+   "inliers": 1592,
+   "rms_px": 2.58,
+   "how": "rays, then the scan's own depth",
+   "note": "",
+   "near_m": 1,
+   "way": [
+    -0.01,
+    0.0,
+    -1.0
+   ]
+  },
+  "hkm.1fb0d15d-8a6f-47f4-8d14-4f3d0b1e84eb": {
+   "position": [
+    -41.1525,
+    0.34,
+    -18.7477
+   ],
+   "quaternion": [
+    0.0740396,
+    -0.7282384,
+    0.0856285,
+    0.6759103
+   ],
+   "fov_y_deg": 28.3371,
+   "width": 2999,
+   "height": 3000,
+   "verdict": "right",
+   "inliers": 4180,
+   "rms_px": 6.85,
+   "how": "rays",
+   "note": "dome up to 1 % high with the plain camera, on the spot with the shifted one",
+   "near_m": 1,
+   "shifted": {
+    "position": [
+     -41.7673,
+     0.2658,
+     -18.7857
+    ],
+    "quaternion": [
+     0.0353993,
+     -0.7357642,
+     0.0436259,
+     0.6749035
+    ],
+    "fov_y_deg": 28.2335,
+    "rms_px": 3.99,
+    "verdict": "right",
+    "optical_centre": [
+     1567.1,
+     2183.7
+    ]
+   }
+  },
+  "hkm.15831C66-3401-4B56-935E-EFB67ADC0A64": {
+   "position": [
+    -44.5952,
+    1.9284,
+    -27.6573
+   ],
+   "quaternion": [
+    0.0722234,
+    -0.7468939,
+    0.0958852,
+    0.6540179
+   ],
+   "fov_y_deg": 19.3291,
+   "width": 1920,
+   "height": 1335,
+   "verdict": "right",
+   "inliers": 2826,
+   "rms_px": 1.98,
+   "how": "rays, then the scan's own depth",
+   "note": "",
+   "near_m": 53.6
+  },
+  "hkm.2A173682-57F9-4D5E-A61E-0CFDBACD404A": {
+   "position": [
+    19.26,
+    1.3181,
+    61.2635
+   ],
+   "quaternion": [
+    0.1069064,
+    -0.3948389,
+    0.0522332,
+    0.9110131
+   ],
+   "fov_y_deg": 34.0263,
+   "width": 1920,
+   "height": 1339,
+   "verdict": "right",
+   "inliers": 2295,
+   "rms_px": 2.19,
+   "how": "rays, then the scan's own depth",
+   "note": "",
+   "near_m": 23.8
+  },
+  "hkm.9442698D-0246-42C5-ACAB-E74986281568": {
+   "position": [
+    -3.632,
+    1.2595,
+    7.246
+   ],
+   "quaternion": [
+    0.086035,
+    -0.6366409,
+    0.063171,
+    0.7637381
+   ],
+   "fov_y_deg": 51.6528,
+   "width": 1920,
+   "height": 1335,
+   "verdict": "right",
+   "inliers": 543,
+   "rms_px": 0.99,
+   "how": "rays, then the scan's own depth",
+   "note": "",
+   "near_m": 23.8
+  },
+  "hkm.8A4D7D16-3F96-4AB0-8A73-85D58C7BF3CF": {
+   "position": [
+    -30.7329,
+    1.2973,
+    -9.9037
+   ],
+   "quaternion": [
+    0.028719,
+    -0.6692052,
+    0.026494,
+    0.7420496
+   ],
+   "fov_y_deg": 64.7055,
+   "width": 1440,
+   "height": 1920,
+   "verdict": "right",
+   "inliers": 1153,
+   "rms_px": 0.97,
+   "how": "rays, then the scan's own depth",
+   "note": "",
+   "near_m": 41.7
+  },
+  "hkm.0C209D85-A8A5-4CCF-B6AC-1708264C71D1": {
+   "position": [
+    31.1556,
+    -0.3479,
+    78.6815
+   ],
+   "quaternion": [
+    0.0892956,
+    -0.4153925,
+    0.0456204,
+    0.9040985
+   ],
+   "fov_y_deg": 53.1318,
+   "width": 1400,
+   "height": 1920,
+   "verdict": "near",
+   "inliers": 1644,
+   "rms_px": 4.68,
+   "how": "rays, then the scan's own depth",
+   "note": "right wing about 2 % off with the plain camera (raised lens); fits with the shifted one",
+   "near_m": 1,
+   "shifted": {
+    "position": [
+     42.198,
+     1.2864,
+     70.4414
+    ],
+    "quaternion": [
+     -0.0062381,
+     -0.4417767,
+     -0.0044773,
+     0.8970922
+    ],
+    "fov_y_deg": 62.0166,
+    "rms_px": 1.86,
+    "verdict": "right",
+    "optical_centre": [
+     806.9,
+     1332.5
+    ]
+   }
+  },
+  "hkm.A754C4F4-A89A-4827-80D6-EA5E0217E51F": {
+   "position": [
+    3.0522,
+    3.512,
+    -60.3659
+   ],
+   "quaternion": [
+    0.0514143,
+    -0.8092361,
+    0.0930268,
+    0.5777884
+   ],
+   "fov_y_deg": 62.4692,
+   "width": 1920,
+   "height": 1398,
+   "verdict": "near",
+   "inliers": 1516,
+   "rms_px": 6.98,
+   "how": "rays, then the scan's own depth",
+   "note": "pavilion and dome about 1.5 to 2 % off with the plain camera; fits with the shifted one",
+   "near_m": 41.7,
+   "shifted": {
+    "position": [
+     0.707,
+     3.7408,
+     -60.8971
+    ],
+    "quaternion": [
+     -0.0154727,
+     -0.8454972,
+     -0.0050965,
+     0.5337313
+    ],
+    "fov_y_deg": 63.0129,
+    "rms_px": 0.66,
+    "verdict": "right",
+    "optical_centre": [
+     1092.8,
+     970.5
+    ]
+   }
+  },
+  "hkm.8D727349-E9F7-4E2D-8017-ABC2B0D44812": {
+   "position": [
+    -40.9364,
+    -1.1387,
+    60.5601
+   ],
+   "quaternion": [
+    0.0749962,
+    -0.5698724,
+    0.0616426,
+    0.8159787
+   ],
+   "fov_y_deg": 23.1663,
+   "width": 1395,
+   "height": 1920,
+   "verdict": "near",
+   "inliers": 3757,
+   "rms_px": 5.05,
+   "how": "rays, then the scan's own depth",
+   "note": "dome about 2 % high with the plain camera; fits with the shifted one",
+   "near_m": 77.4,
+   "shifted": {
+    "position": [
+     -15.5619,
+     1.2122,
+     52.2004
+    ],
+    "quaternion": [
+     -0.0221124,
+     -0.5798941,
+     -0.0106027,
+     0.8143227
+    ],
+    "fov_y_deg": 28.5281,
+    "rms_px": 2.73,
+    "verdict": "right",
+    "optical_centre": [
+     792.4,
+     1975.8
+    ]
+   }
+  },
+  "hkm.902E539F-B28F-4B42-A54A-A3C8246522B8": {
+   "position": [
+    70.207,
+    6.0436,
+    -21.7204
+   ],
+   "quaternion": [
+    0.0036752,
+    0.924038,
+    0.0073642,
+    0.382212
+   ],
+   "fov_y_deg": 35.5495,
+   "width": 1920,
+   "height": 1428,
+   "verdict": "no",
+   "inliers": 788,
+   "rms_px": 1.21,
+   "how": "rays, then the scan's own depth",
+   "note": "statue and city hall fit; the 2026 tree hides the left of the view; not used: this view looks at the south side, which the cleared scan has only as fragments",
+   "verdict_by_scan": {
+    "v-both": "right",
+    "v-tue": "no"
+   },
+   "near_m": 1
+  },
+  "hkm.4BBE8595-9423-4683-8193-A8CCACCA6077": {
+   "position": [
+    76.5151,
+    8.8759,
+    -28.5912
+   ],
+   "quaternion": [
+    -0.0008968,
+    0.9263159,
+    0.022051,
+    0.3761009
+   ],
+   "fov_y_deg": 31.2301,
+   "width": 1920,
+   "height": 1555,
+   "verdict": "no",
+   "inliers": 496,
+   "rms_px": 1.99,
+   "how": "rays, then the scan's own depth",
+   "note": "statue and city hall fit; the 2026 tree hides the left of the view; not used: this view looks at the south side, which the cleared scan has only as fragments",
+   "verdict_by_scan": {
+    "v-both": "right",
+    "v-tue": "no"
+   },
+   "near_m": 1
+  },
+  "hkm.7852ba94-59a5-46bc-a04a-468db9d944a6": {
+   "position": [
+    86.3562,
+    10.416,
+    -16.0598
+   ],
+   "quaternion": [
+    -0.0180367,
+    0.9002154,
+    0.0432835,
+    0.4329128
+   ],
+   "fov_y_deg": 43.0302,
+   "width": 3000,
+   "height": 2000,
+   "verdict": "no",
+   "inliers": 417,
+   "rms_px": 2.42,
+   "how": "rays, then the scan's own depth",
+   "note": "palace, houses and statue fit; the tree of 2021 stood a little to the side of the one of 2026; not used: this view looks at the south side, which the cleared scan has only as fragments",
+   "verdict_by_scan": {
+    "v-both": "right",
+    "v-tue": "no"
+   },
+   "near_m": 1
+  },
+  "hkm.b40c4bbb-0a42-4243-9236-8a62d1448f21": {
+   "position": [
+    79.5644,
+    10.3918,
+    -36.4641
+   ],
+   "quaternion": [
+    -0.0175048,
+    0.9461564,
+    0.0209162,
+    0.3225589
+   ],
+   "fov_y_deg": 32.3742,
+   "width": 3000,
+   "height": 2394,
+   "verdict": "no",
+   "inliers": 970,
+   "rms_px": 11.46,
+   "how": "the scan's own depth, seen from other photos' cameras, and spots marked by hand",
+   "note": "palace, city hall, statue and carousel fit; how far back the camera stood is known only to several metres, which does not show in the picture; not used: this view looks at the south side, which the cleared scan has only as fragments",
+   "verdict_by_scan": {
+    "v-both": "right",
+    "v-tue": "no"
+   },
+   "near_m": 8,
+   "way": [
+    0.0,
+    3.0,
+    0.0
+   ]
+  },
+  "hkm.8DAC0170-457F-44C6-88D5-76223BE1D0B1": {
+   "position": [
+    58.5902,
+    1.225,
+    19.3214
+   ],
+   "quaternion": [
+    0.0208586,
+    0.9490667,
+    -0.0212359,
+    0.3136659
+   ],
+   "fov_y_deg": 24.0571,
+   "width": 1920,
+   "height": 1552,
+   "verdict": "no",
+   "inliers": 505,
+   "rms_px": 1.76,
+   "how": "rays, then the scan's own depth",
+   "note": "cornices, chimneys and city hall's pediment fit; everything below the first floors is hidden by the market in the scan; not used: the cleared scan barely has the houses this view looks at",
+   "verdict_by_scan": {
+    "v-both": "right",
+    "v-tue": "no"
+   },
+   "near_m": 1
+  },
+  "hkm.D407A0C8-C083-4ACE-B49E-8B4F963CBF23": {
+   "position": null,
+   "quaternion": null,
+   "fov_y_deg": null,
+   "width": 1395,
+   "height": 1920,
+   "verdict": "no",
+   "inliers": 1974,
+   "rms_px": null,
+   "how": "rays, then the scan's own depth",
+   "note": "Cathedral about fits, the statue is far off"
+  },
+  "hkm.FDDBE1DD-57C2-496F-BCC8-A44070A0B796": {
+   "position": null,
+   "quaternion": null,
+   "fov_y_deg": null,
+   "width": 1280,
+   "height": 1920,
+   "verdict": "no",
+   "inliers": 264,
+   "rms_px": null,
+   "how": "rays",
+   "note": "the scan is empty there"
+  }
+ }
+}

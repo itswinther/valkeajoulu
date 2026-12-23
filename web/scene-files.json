@@ -1,0 +1,149 @@
+{
+ "release": {
+  "url": "https://github.com/itswinther/valkeajoulu/releases/download/scene-2026-12-22/senate-square-scene.tar",
+  "bytes": 24012800,
+  "sha256": "6f10037516060d73049cd8e589bb14783d28abf5d7eb5d5ab756c834bfb42e47"
+ },
+ "files": [
+  {
+   "path": "today/square-lod.rad",
+   "bytes": 3456,
+   "sha256": "88c77451e7001d6a2eed63f0eb2462353be1b73b63b79be1f52e02dc4b7da9f0"
+  },
+  {
+   "path": "today/square-lod-0.radc",
+   "bytes": 1376088,
+   "sha256": "a10140c353de7ddc68345c8bf6dbc6d27c13a4efd10c2bc5d26f5bf2a2333d13"
+  },
+  {
+   "path": "today/square-lod-1.radc",
+   "bytes": 1292040,
+   "sha256": "70cfb1da068630c1169d4157050bffa2152a55f682fe7e72d189ba1938f8042a"
+  },
+  {
+   "path": "today/square-lod-2.radc",
+   "bytes": 1306632,
+   "sha256": "a4aa4300db7b5b00e313d172236cdb9f2f56bd3faa1a87071dff48b8d0481bf6"
+  },
+  {
+   "path": "today/square-lod-3.radc",
+   "bytes": 1156856,
+   "sha256": "336c772bc90a9ca52231510ecd57be9dd22d87e38dd9b4c89389ab02e7cc2ff8"
+  },
+  {
+   "path": "today/square-lod-4.radc",
+   "bytes": 1264104,
+   "sha256": "3eae80ecc811a02d39a985e67f61e7611b923c96439b065b54c51e9fe8861e81"
+  },
+  {
+   "path": "today/square-lod-5.radc",
+   "bytes": 956312,
+   "sha256": "7f769e067a5f46c729f9fef3f84460872448be1d072497f8fe44fbdb5006c5a1"
+  },
+  {
+   "path": "today/square-lod-6.radc",
+   "bytes": 910016,
+   "sha256": "2a278215e092040f103f64082ad19e059350b72dacdb1678d0bb923ee84ba440"
+  },
+  {
+   "path": "today/square-lod-7.radc",
+   "bytes": 1216368,
+   "sha256": "256b7ea7bca4cd5900c680849568a379024bf2f77fa0452948683e1ad4fb0af7"
+  },
+  {
+   "path": "today/square-lod-8.radc",
+   "bytes": 1172760,
+   "sha256": "cecd5d3fde2edd7265029c388c18b5090a037161fef2ed0003bc4ef3960e42b9"
+  },
+  {
+   "path": "today/square-lod-9.radc",
+   "bytes": 823504,
+   "sha256": "37cc5d94c5fae4a41925eb24c6d858734629aef2e99c0825bef0626140ae3b70"
+  },
+  {
+   "path": "today/square-lod-10.radc",
+   "bytes": 812208,
+   "sha256": "306a1b06b13b81c809fec60306a8fc4546845da405f514847d07d5dd8229439d"
+  },
+  {
+   "path": "today/square-lod-11.radc",
+   "bytes": 837616,
+   "sha256": "70edab3304ca022508bade2d02723871742fdf39485367e3af393754c2642684"
+  },
+  {
+   "path": "today/square-lod-12.radc",
+   "bytes": 1215544,
+   "sha256": "cc1b608865a3052f74946a29fdd2e3332efc54cfb42e5c9dfc896baab4640d34"
+  },
+  {
+   "path": "today/square-lod-13.radc",
+   "bytes": 1164952,
+   "sha256": "5efda9f62303579099c09e27a50481ee0bde995bc01ff2c0d398ee7a3c18b448"
+  },
+  {
+   "path": "today/square-lod-14.radc",
+   "bytes": 606272,
+   "sha256": "b8c81aa4d3ffa545886f542be6559af55dc41ee26d4dddc709c5bbafb3928e92"
+  },
+  {
+   "path": "today/square-lod-15.radc",
+   "bytes": 1221616,
+   "sha256": "5ed86c492d0fcaa66ac9088c25c185ce3ca02e664d2d63e167115814b3ea3c09"
+  },
+  {
+   "path": "today/square-lod-16.radc",
+   "bytes": 1096376,
+   "sha256": "fc12b8c175d65dfe4d677e269ba6eccac24ad0ad9fac19d9e910dc4831997ae5"
+  },
+  {
+   "path": "today/square-lod-17.radc",
+   "bytes": 1077656,
+   "sha256": "cbb798357ed52a1a12d6f3fe2e8813619a520076b1daec4c6a51efa176b372ba"
+  },
+  {
+   "path": "today/square-lod-18.radc",
+   "bytes": 1257856,
+   "sha256": "c26af048d4078584e93ecaa353d0cae588e9089e432a1e699899b71021d8b921"
+  },
+  {
+   "path": "today/square-lod-19.radc",
+   "bytes": 1195320,
+   "sha256": "a75f9816ec7fcc80aeb088794e154f69662b72547c6a90e19a0cfe3485fd4010"
+  },
+  {
+   "path": "today/square-lod-20.radc",
+   "bytes": 1273512,
+   "sha256": "6872210e40988d17dcf41ada948f997292cd662272dcf7d005b81b2e3a894bf4"
+  },
+  {
+   "path": "today/square-lod-21.radc",
+   "bytes": 103304,
+   "sha256": "eac7fb97d30facbb45ed5725341071b0239043d5abcdf347bca81f805d37913c"
+  },
+  {
+   "path": "today/today-poster-wide.jpg",
+   "bytes": 91072,
+   "sha256": "ee8b7025dd0fc4ca18a618cb3eb764f28c128d0fd6cc1e40c0a067e2901e81c1"
+  },
+  {
+   "path": "today/today-snowmap-wide.png",
+   "bytes": 271231,
+   "sha256": "69fd39827da978288852dfaa1fb894d9b000eeb19001bd01d4ac7fcba62c873e"
+  },
+  {
+   "path": "today/today-poster-tall.jpg",
+   "bytes": 60827,
+   "sha256": "4e54974e4a680fae3b5b6472c00ac5657f0e077909ba021082b98972ee797cab"
+  },
+  {
+   "path": "today/today-snowmap-tall.png",
+   "bytes": 186146,
+   "sha256": "1ed7ab437f29f54e21790dbaef7749f39837d5e249ef9714a0e31a28635cb0b9"
+  },
+  {
+   "path": "today/today-snowsurf.png",
+   "bytes": 40506,
+   "sha256": "56dbe758d1155ac6e688ff0faf15f5557a3b960b5e27326d44c2518d45107d9c"
+  }
+ ]
+}

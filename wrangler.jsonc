@@ -1,0 +1,41 @@
+// The whole site in one config: the Vite build (web/dist) as Workers static assets, and one Worker route,
+// POST /api/log, the anonymous year log (worker/src/index.js). Every other request is a file.
+// Checked against https://developers.cloudflare.com/workers/static-assets/binding/#run_worker_first and
+// https://developers.cloudflare.com/workers/wrangler/configuration/ (19 Dec 2026).
+// `npm run dev` runs `wrangler dev` on 127.0.0.1:8787.
+{
+  "$schema": "./node_modules/wrangler/config-schema.json",
+  "name": "white-christmas-time-machine",
+  "main": "worker/src/index.js",
+  "compatibility_date": "2026-12-19",
+  // Served only on the site's own domain: no open workers.dev address and no preview URLs.
+  "workers_dev": false,
+  "preview_urls": false,
+  "routes": [{ "pattern": "valkeajoulu.eu", "custom_domain": true }],
+  "assets": {
+    "directory": "./web/dist",
+    // Only /api/* runs the Worker first; the page, its data and the scene are served as files without it.
+    "run_worker_first": ["/api/*"]
+  },
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "wctm-year-log",
+      // Your own D1 database's id for a deploy; local runs use a copy on disk. Schema: worker/schema.sql.
+      "database_id": "00000000-0000-0000-0000-000000000000"
+    }
+  ],
+  // Per-address limit: 30 calls a minute in each Cloudflare location (period must be 10 or 60).
+  "ratelimits": [
+    { "name": "PER_IP_MINUTE", "namespace_id": "1001", "simple": { "limit": 30, "period": 60 } }
+  ],
+  // Whole-site daily cap and per-address daily share; the tests override them with --var.
+  "vars": { "DAILY_CAP": "40000", "IP_DAILY_SHARE": "300" },
+  // Console logs only (the store-failure count); no invocation logs, which would carry each request's metadata.
+  "observability": { "enabled": true, "logs": { "invocation_logs": false } },
+  "send_metrics": false,
+  "dev": {
+    "ip": "127.0.0.1",
+    "port": 8787
+  }
+}

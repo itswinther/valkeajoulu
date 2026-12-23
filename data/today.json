@@ -1,0 +1,106 @@
+{
+ "schema": "today/1",
+ "id": "today-2026-12-22",
+ "splat": {
+  "url": "/splats/today/square-lod.rad",
+  "format": "rad-chunked",
+  "paged": true,
+  "splats": 893997,
+  "bytes": 23340368,
+  "chunks": 22
+ },
+ "transform": {
+  "scale": 2.978638553300029,
+  "rotation": [
+   [
+    0.2970511123450036,
+    0.3313733580119116,
+    0.8955179139774401
+   ],
+   [
+    -0.03164994763277091,
+    -0.9339187261057039,
+    0.3560815831294047
+   ],
+   [
+    0.9543368993544358,
+    -0.13411752543575425,
+    -0.2669336470015559
+   ]
+  ],
+  "translation": [
+   23.152372667239092,
+   1.4913554894554204,
+   19.83294573832866
+  ],
+  "source": "scene_transform.json"
+ },
+ "camera": {
+  "position": [
+   -8,
+   2.6,
+   5
+  ],
+  "target": [
+   60,
+   11,
+   3.2
+  ],
+  "fov": 44
+ },
+ "seenYaw": [
+  45.5,
+  127
+ ],
+ "cameraTall": {
+  "position": [
+   -17,
+   3.2,
+   17
+  ],
+  "target": [
+   60,
+   11,
+   0.8
+  ],
+  "fov": 28.5
+ },
+ "poster": {
+  "wide": {
+   "src": "/splats/today/today-poster-wide.jpg",
+   "width": 1280,
+   "height": 800,
+   "snowMap": "/splats/today/today-snowmap-wide.png",
+   "bytes": 91072
+  },
+  "tall": {
+   "src": "/splats/today/today-poster-tall.jpg",
+   "width": 640,
+   "height": 1280,
+   "snowMap": "/splats/today/today-snowmap-tall.png",
+   "bytes": 60827
+  }
+ },
+ "credit": {
+  "kind": "own-scan",
+  "from": "2026-12-21",
+  "date": "2026-12-22"
+ },
+ "snowSurfaces": {
+  "src": "/splats/today/today-snowsurf.png",
+  "origin_xz": [
+   -114.25,
+   -111
+  ],
+  "cell_m": 0.25,
+  "height_step_m": 0.25,
+  "band_m": [
+   0.3,
+   0.15,
+   0.25,
+   0.4
+  ]
+ },
+ "scan": "~/wctm/out/scan/senate-2day/v-both/export/scene.ply",
+ "made_at": "2026-12-22T15:32:37.525Z"
+}

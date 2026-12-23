@@ -1,0 +1,77 @@
+{
+ "schema": "photo-cameras/1",
+ "note": "Test cameras: two placed by hand on the scan of 21 December 2026, one made up. The tests put the name of the scan on the page in `scan`.",
+ "scan": "",
+ "photos": {
+  "hkm.AA59E019-834D-40F5-A8D6-4F965830BB58": {
+   "position": [
+    -16.5768,
+    0.8965,
+    42.0073
+   ],
+   "quaternion": [
+    0.1099376,
+    -0.5902521,
+    0.0451256,
+    0.7984234
+   ],
+   "fov_y_deg": 32.9434,
+   "width": 1920,
+   "height": 1274,
+   "near_m": 6,
+   "verdict": "right"
+  },
+  "hkm.CABC9583-7885-4E13-8F15-15FCD4E36AE7": {
+   "position": [
+    15.8524,
+    2.1744,
+    12.4302
+   ],
+   "quaternion": [
+    0.149165,
+    -0.6619822,
+    0.1103529,
+    0.7261898
+   ],
+   "fov_y_deg": 40.0697,
+   "width": 1920,
+   "height": 1916,
+   "verdict": "right"
+  },
+  "hkm.5E4D7196-A8B5-44A3-B17A-FBDA95F5C7EB": {
+   "position": [
+    -20.0,
+    0.7,
+    30.0
+   ],
+   "quaternion": [
+    0.0499099,
+    0.3002708,
+    0.0199985,
+    0.9523374
+   ],
+   "fov_y_deg": 48,
+   "width": 1400,
+   "height": 1917,
+   "verdict": "right",
+   "shifted": {
+    "position": [
+     -19.0,
+     0.7,
+     31.0
+    ],
+    "quaternion": [
+     0.0499099,
+     0.3002708,
+     0.0199985,
+     0.9523374
+    ],
+    "fov_y_deg": 50,
+    "optical_centre": [
+     720,
+     1270
+    ]
+   }
+  }
+ }
+}

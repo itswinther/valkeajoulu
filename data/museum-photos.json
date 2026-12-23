@@ -1,0 +1,1174 @@
+{
+ "schema": "museum-photos/1",
+ "source": "Helsinki City Museum, through Finna (records in data/finna-*.json)",
+ "exceptions": {
+  "2000": "the photo is from February 2000, the year's own; FMI recorded no snow at the station and some on open ground nearby"
+ },
+ "years": {
+  "1911": "hkm.5E4D7196-A8B5-44A3-B17A-FBDA95F5C7EB",
+  "1912": "hkm.5E4D7196-A8B5-44A3-B17A-FBDA95F5C7EB",
+  "1913": "hkm.5E4D7196-A8B5-44A3-B17A-FBDA95F5C7EB",
+  "1914": "hkm.5E4D7196-A8B5-44A3-B17A-FBDA95F5C7EB",
+  "1915": "hkm.5E4D7196-A8B5-44A3-B17A-FBDA95F5C7EB",
+  "1916": "hkm.5E4D7196-A8B5-44A3-B17A-FBDA95F5C7EB",
+  "1917": "hkm.5E4D7196-A8B5-44A3-B17A-FBDA95F5C7EB",
+  "1918": "hkm.5E4D7196-A8B5-44A3-B17A-FBDA95F5C7EB",
+  "1919": "hkm.5E4D7196-A8B5-44A3-B17A-FBDA95F5C7EB",
+  "1920": "hkm.32A64B29-F7AF-40F0-9C38-C4FFA38F1F5D",
+  "1921": "hkm.651AFDE8-E45B-4DDF-A870-1726AE0FE6F0",
+  "1922": "hkm.651AFDE8-E45B-4DDF-A870-1726AE0FE6F0",
+  "1923": "hkm.651AFDE8-E45B-4DDF-A870-1726AE0FE6F0",
+  "1924": "hkm.F436F46A-D819-4C11-8659-AFA33B25CCC6",
+  "1925": "hkm.651AFDE8-E45B-4DDF-A870-1726AE0FE6F0",
+  "1926": "hkm.651AFDE8-E45B-4DDF-A870-1726AE0FE6F0",
+  "1927": "hkm.651AFDE8-E45B-4DDF-A870-1726AE0FE6F0",
+  "1928": "hkm.F436F46A-D819-4C11-8659-AFA33B25CCC6",
+  "1929": "hkm.F436F46A-D819-4C11-8659-AFA33B25CCC6",
+  "1930": "hkm.60776C7E-919B-458F-95D4-92D8139D8472",
+  "1931": "hkm.F13E4125-4646-43BB-B09B-630752147D4D",
+  "1932": "hkm.60776C7E-919B-458F-95D4-92D8139D8472",
+  "1933": "hkm.F13E4125-4646-43BB-B09B-630752147D4D",
+  "1934": "hkm.60776C7E-919B-458F-95D4-92D8139D8472",
+  "1935": "hkm.F13E4125-4646-43BB-B09B-630752147D4D",
+  "1936": "hkm.60776C7E-919B-458F-95D4-92D8139D8472",
+  "1937": "hkm.F13E4125-4646-43BB-B09B-630752147D4D",
+  "1938": "hkm.F13E4125-4646-43BB-B09B-630752147D4D",
+  "1939": "hkm.F13E4125-4646-43BB-B09B-630752147D4D",
+  "1940": "hkm.da0a6a74-ebe4-440b-a6db-bc2defe1dc9c",
+  "1941": "hkm.da0a6a74-ebe4-440b-a6db-bc2defe1dc9c",
+  "1942": "hkm.da0a6a74-ebe4-440b-a6db-bc2defe1dc9c",
+  "1943": "hkm.da0a6a74-ebe4-440b-a6db-bc2defe1dc9c",
+  "1944": "hkm.da0a6a74-ebe4-440b-a6db-bc2defe1dc9c",
+  "1945": "hkm.da0a6a74-ebe4-440b-a6db-bc2defe1dc9c",
+  "1946": "hkm.da0a6a74-ebe4-440b-a6db-bc2defe1dc9c",
+  "1947": "hkm.da0a6a74-ebe4-440b-a6db-bc2defe1dc9c",
+  "1948": "hkm.da0a6a74-ebe4-440b-a6db-bc2defe1dc9c",
+  "1949": "hkm.da0a6a74-ebe4-440b-a6db-bc2defe1dc9c",
+  "1950": "hkm.AA59E019-834D-40F5-A8D6-4F965830BB58",
+  "1951": "hkm.AA59E019-834D-40F5-A8D6-4F965830BB58",
+  "1952": "hkm.2F8D57DB-9563-4D62-934D-26CD1F4AFDFA",
+  "1953": "hkm.AA59E019-834D-40F5-A8D6-4F965830BB58",
+  "1954": "hkm.AA59E019-834D-40F5-A8D6-4F965830BB58",
+  "1955": "hkm.2F8D57DB-9563-4D62-934D-26CD1F4AFDFA",
+  "1956": "hkm.AA59E019-834D-40F5-A8D6-4F965830BB58",
+  "1957": "hkm.7F8B922F-E08F-4E2F-A157-0E379193A82E",
+  "1958": "hkm.2F8D57DB-9563-4D62-934D-26CD1F4AFDFA",
+  "1959": "hkm.2F8D57DB-9563-4D62-934D-26CD1F4AFDFA",
+  "1960": "hkm.CABC9583-7885-4E13-8F15-15FCD4E36AE7",
+  "1961": "hkm.CABC9583-7885-4E13-8F15-15FCD4E36AE7",
+  "1962": "hkm.CABC9583-7885-4E13-8F15-15FCD4E36AE7",
+  "1963": "hkm.CABC9583-7885-4E13-8F15-15FCD4E36AE7",
+  "1964": "hkm.CABC9583-7885-4E13-8F15-15FCD4E36AE7",
+  "1965": "hkm.6E249357-A176-485D-AF84-83A860CC94F0",
+  "1966": "hkm.6E249357-A176-485D-AF84-83A860CC94F0",
+  "1967": "hkm.6E249357-A176-485D-AF84-83A860CC94F0",
+  "1968": "hkm.6E249357-A176-485D-AF84-83A860CC94F0",
+  "1969": "hkm.6E249357-A176-485D-AF84-83A860CC94F0",
+  "1970": "hkm.52676B6A-981F-4870-98A4-DBECA835F630",
+  "1971": "hkm.52676B6A-981F-4870-98A4-DBECA835F630",
+  "1972": "hkm.06B8B6C2-2BAF-43D3-9BCF-4C70902D5F97",
+  "1973": "hkm.52676B6A-981F-4870-98A4-DBECA835F630",
+  "1974": "hkm.06B8B6C2-2BAF-43D3-9BCF-4C70902D5F97",
+  "1975": "hkm.1268843D-C65B-4D10-AE9A-F85EA1EF54E4",
+  "1976": "hkm.1268843D-C65B-4D10-AE9A-F85EA1EF54E4",
+  "1977": "hkm.1268843D-C65B-4D10-AE9A-F85EA1EF54E4",
+  "1978": "hkm.1268843D-C65B-4D10-AE9A-F85EA1EF54E4",
+  "1979": "hkm.1268843D-C65B-4D10-AE9A-F85EA1EF54E4",
+  "1980": "hkm.14CFF3F9-4B57-4528-A6DB-F10C20097FD1",
+  "1981": "hkm.44672F17-3330-496B-B461-8D036C0FDC02",
+  "1982": "hkm.14CFF3F9-4B57-4528-A6DB-F10C20097FD1",
+  "1983": "hkm.14CFF3F9-4B57-4528-A6DB-F10C20097FD1",
+  "1984": "hkm.44672F17-3330-496B-B461-8D036C0FDC02",
+  "1985": "hkm.14CFF3F9-4B57-4528-A6DB-F10C20097FD1",
+  "1986": "hkm.44672F17-3330-496B-B461-8D036C0FDC02",
+  "1987": "hkm.44672F17-3330-496B-B461-8D036C0FDC02",
+  "1988": "hkm.44672F17-3330-496B-B461-8D036C0FDC02",
+  "1989": "hkm.44672F17-3330-496B-B461-8D036C0FDC02",
+  "1990": "hkm.8D727349-E9F7-4E2D-8017-ABC2B0D44812",
+  "1991": "hkm.0C209D85-A8A5-4CCF-B6AC-1708264C71D1",
+  "1992": "hkm.0C209D85-A8A5-4CCF-B6AC-1708264C71D1",
+  "1993": "hkm.8D727349-E9F7-4E2D-8017-ABC2B0D44812",
+  "1994": "hkm.0C209D85-A8A5-4CCF-B6AC-1708264C71D1",
+  "1995": "hkm.A754C4F4-A89A-4827-80D6-EA5E0217E51F",
+  "1996": "hkm.8D727349-E9F7-4E2D-8017-ABC2B0D44812",
+  "1997": "hkm.A754C4F4-A89A-4827-80D6-EA5E0217E51F",
+  "1998": "hkm.8D727349-E9F7-4E2D-8017-ABC2B0D44812",
+  "1999": "hkm.8D727349-E9F7-4E2D-8017-ABC2B0D44812",
+  "2000": "hkm.72ac8753-d471-4dfb-9d37-6e29f377cdaf",
+  "2001": "hkm.72ac8753-d471-4dfb-9d37-6e29f377cdaf",
+  "2002": "hkm.72ac8753-d471-4dfb-9d37-6e29f377cdaf",
+  "2003": "hkm.72ac8753-d471-4dfb-9d37-6e29f377cdaf",
+  "2004": "hkm.72ac8753-d471-4dfb-9d37-6e29f377cdaf",
+  "2005": "hkm.72ac8753-d471-4dfb-9d37-6e29f377cdaf",
+  "2006": "hkm.72ac8753-d471-4dfb-9d37-6e29f377cdaf",
+  "2007": "hkm.72ac8753-d471-4dfb-9d37-6e29f377cdaf",
+  "2008": "hkm.72ac8753-d471-4dfb-9d37-6e29f377cdaf",
+  "2009": "hkm.72ac8753-d471-4dfb-9d37-6e29f377cdaf",
+  "2010": "hkm.8366660B-B65E-4D30-960D-4480313A73AD",
+  "2011": "hkm.8366660B-B65E-4D30-960D-4480313A73AD",
+  "2012": "hkm.8366660B-B65E-4D30-960D-4480313A73AD",
+  "2013": "hkm.8366660B-B65E-4D30-960D-4480313A73AD",
+  "2014": "hkm.8366660B-B65E-4D30-960D-4480313A73AD",
+  "2015": "hkm.8366660B-B65E-4D30-960D-4480313A73AD",
+  "2016": "hkm.8366660B-B65E-4D30-960D-4480313A73AD",
+  "2017": "hkm.8366660B-B65E-4D30-960D-4480313A73AD",
+  "2018": "hkm.8366660B-B65E-4D30-960D-4480313A73AD",
+  "2019": "hkm.8366660B-B65E-4D30-960D-4480313A73AD",
+  "2020": "hkm.729FD5A4-7745-4E25-8129-B254524E1E2C",
+  "2021": "hkm.c98feab1-6209-4ad2-aeb4-8319b7de9132",
+  "2022": "hkm.c98feab1-6209-4ad2-aeb4-8319b7de9132",
+  "2023": "hkm.c98feab1-6209-4ad2-aeb4-8319b7de9132",
+  "2024": "hkm.1fb0d15d-8a6f-47f4-8d14-4f3d0b1e84eb",
+  "2025": "hkm.1fb0d15d-8a6f-47f4-8d14-4f3d0b1e84eb"
+ },
+ "photos": [
+  {
+   "id": "hkm.5E4D7196-A8B5-44A3-B17A-FBDA95F5C7EB",
+   "title": "Nikolain kirkko (Tuomiokirkko) ja Aleksanteri II patsas",
+   "date": {
+    "from": "1915-01-01",
+    "to": "1915-12-31"
+   },
+   "date_raw": "[1915-01-01 TO 1915-12-31]",
+   "photographers": [
+    "Wasastjerna, Nils Jakob"
+   ],
+   "institution": "Helsingin kaupunginmuseo",
+   "licence": "PDM",
+   "record_url": "https://www.finna.fi/Record/hkm.5E4D7196-A8B5-44A3-B17A-FBDA95F5C7EB",
+   "snow": "no",
+   "tall": {
+    "url": "/photos/5e4d7196-tall.webp",
+    "width": 900,
+    "height": 1452,
+    "bytes": 148812,
+    "focus": [
+     0.353,
+     0.35
+    ],
+    "crop": [
+     0.0,
+     0.0,
+     0.848787,
+     1.0
+    ]
+   },
+   "wide": {
+    "url": "/photos/5e4d7196-wide.webp",
+    "width": 1400,
+    "height": 1917,
+    "bytes": 238334,
+    "focus": [
+     0.5,
+     0.3
+    ]
+   }
+  },
+  {
+   "id": "hkm.32A64B29-F7AF-40F0-9C38-C4FFA38F1F5D",
+   "title": "Henkilöauto Senaatintorilla",
+   "date": {
+    "from": "1920-01-01",
+    "to": "1920-12-31"
+   },
+   "date_raw": "[1920-01-01 TO 1920-12-31]",
+   "photographers": [
+    "Sundström, Eric"
+   ],
+   "institution": "Helsingin kaupunginmuseo",
+   "licence": "PDM",
+   "record_url": "https://www.finna.fi/Record/hkm.32A64B29-F7AF-40F0-9C38-C4FFA38F1F5D",
+   "snow": "no",
+   "tall": {
+    "url": "/photos/32a64b29-tall.webp",
+    "width": 900,
+    "height": 1452,
+    "bytes": 166568,
+    "focus": [
+     0.5,
+     0.4
+    ],
+    "crop": [
+     0.23125,
+     0.0,
+     0.477604,
+     1.0
+    ]
+   },
+   "wide": {
+    "url": "/photos/32a64b29-wide.webp",
+    "width": 1920,
+    "height": 1479,
+    "bytes": 315994,
+    "focus": [
+     0.5,
+     0.42
+    ]
+   }
+  },
+  {
+   "id": "hkm.651AFDE8-E45B-4DDF-A870-1726AE0FE6F0",
+   "title": "Lumipyry Senaatintorilla",
+   "date": {
+    "from": "1920-01-01",
+    "to": "1929-12-31"
+   },
+   "date_raw": "[1920-01-01 TO 1929-12-31]",
+   "photographers": [
+    "Broström, Karl Oskar"
+   ],
+   "institution": "Helsingin kaupunginmuseo",
+   "licence": "PDM",
+   "record_url": "https://www.finna.fi/Record/hkm.651AFDE8-E45B-4DDF-A870-1726AE0FE6F0",
+   "snow": "yes",
+   "tall": {
+    "url": "/photos/651afde8-tall.webp",
+    "width": 900,
+    "height": 1452,
+    "bytes": 107300,
+    "focus": [
+     0.491,
+     0.45
+    ],
+    "crop": [
+     0.0,
+     0.0,
+     0.8555,
+     1.0
+    ]
+   },
+   "wide": {
+    "url": "/photos/651afde8-wide.webp",
+    "width": 1391,
+    "height": 1920,
+    "bytes": 182094,
+    "focus": [
+     0.5,
+     0.25
+    ]
+   }
+  },
+  {
+   "id": "hkm.F436F46A-D819-4C11-8659-AFA33B25CCC6",
+   "title": "Nikolainkirkko eli Helsingin Tuomiokirkko Senaatintorilta päin kuvattuna",
+   "date": {
+    "from": "1927-01-01",
+    "to": "1927-12-31"
+   },
+   "date_raw": "[1927-01-01 TO 1927-12-31]",
+   "photographers": [
+    "Havas, Kalle"
+   ],
+   "institution": "Helsingin kaupunginmuseo",
+   "licence": "PDM",
+   "record_url": "https://www.finna.fi/Record/hkm.F436F46A-D819-4C11-8659-AFA33B25CCC6",
+   "snow": "no",
+   "tall": {
+    "url": "/photos/f436f46a-tall.webp",
+    "width": 900,
+    "height": 1450,
+    "bytes": 156846,
+    "focus": [
+     0.5,
+     0.4
+    ],
+    "crop": [
+     0.24375,
+     0.0,
+     0.4125,
+     1.0
+    ]
+   },
+   "wide": {
+    "url": "/photos/f436f46a-wide.webp",
+    "width": 1920,
+    "height": 1276,
+    "bytes": 279266,
+    "focus": [
+     0.5,
+     0.42
+    ]
+   }
+  },
+  {
+   "id": "hkm.F13E4125-4646-43BB-B09B-630752147D4D",
+   "title": "Suurkirkko ( = Helsingin Tuomiokirkko)",
+   "date": {
+    "from": "1937-01-01",
+    "to": "1939-12-31"
+   },
+   "date_raw": "[1937-01-01 TO 1939-12-31]",
+   "photographers": [],
+   "institution": "Helsingin kaupunginmuseo",
+   "licence": "PDM",
+   "record_url": "https://www.finna.fi/Record/hkm.F13E4125-4646-43BB-B09B-630752147D4D",
+   "snow": "yes",
+   "tall": {
+    "url": "/photos/f13e4125-tall.webp",
+    "width": 720,
+    "height": 1162,
+    "bytes": 179592,
+    "focus": [
+     0.5,
+     0.42
+    ],
+    "crop": [
+     0.06611,
+     0.0,
+     0.828114,
+     1.0
+    ]
+   },
+   "wide": {
+    "url": "/photos/f13e4125-wide.webp",
+    "width": 1120,
+    "height": 1497,
+    "bytes": 392004,
+    "focus": [
+     0.5,
+     0.37
+    ]
+   }
+  },
+  {
+   "id": "hkm.60776C7E-919B-458F-95D4-92D8139D8472",
+   "title": "Senaatintori ja suurkirkko kuvattuna Aleksanterinkatu 30",
+   "date": {
+    "from": "1936-01-01",
+    "to": "1936-12-31"
+   },
+   "date_raw": "[1936-01-01 TO 1936-12-31]",
+   "photographers": [
+    "Foto Roos"
+   ],
+   "institution": "Helsingin kaupunginmuseo",
+   "licence": "PDM",
+   "record_url": "https://www.finna.fi/Record/hkm.60776C7E-919B-458F-95D4-92D8139D8472",
+   "snow": "no",
+   "tall": {
+    "url": "/photos/60776c7e-tall.webp",
+    "width": 900,
+    "height": 1453,
+    "bytes": 160238,
+    "focus": [
+     0.5,
+     0.4
+    ],
+    "crop": [
+     0.2,
+     0.0,
+     0.4,
+     1.0
+    ]
+   },
+   "wide": {
+    "url": "/photos/60776c7e-wide.webp",
+    "width": 1920,
+    "height": 1240,
+    "bytes": 418460,
+    "focus": [
+     0.5,
+     0.42
+    ]
+   }
+  },
+  {
+   "id": "hkm.da0a6a74-ebe4-440b-a6db-bc2defe1dc9c",
+   "title": "Tuomiokirkko Senaatintorilla.",
+   "date": {
+    "from": "1940-01-01",
+    "to": "1940-12-31"
+   },
+   "date_raw": "[1940-01-01 TO 1940-12-31]",
+   "photographers": [
+    "Roschier, Börje"
+   ],
+   "institution": "Helsingin kaupunginmuseo",
+   "licence": "PDM",
+   "record_url": "https://www.finna.fi/Record/hkm.da0a6a74-ebe4-440b-a6db-bc2defe1dc9c",
+   "snow": "no",
+   "tall": {
+    "url": "/photos/da0a6a74-tall.webp",
+    "width": 900,
+    "height": 1452,
+    "bytes": 137152,
+    "focus": [
+     0.5,
+     0.4
+    ],
+    "crop": [
+     0.295,
+     0.0,
+     0.41,
+     1.0
+    ]
+   },
+   "wide": {
+    "url": "/photos/da0a6a74-wide.webp",
+    "width": 1920,
+    "height": 1270,
+    "bytes": 212854,
+    "focus": [
+     0.5,
+     0.42
+    ]
+   }
+  },
+  {
+   "id": "hkm.AA59E019-834D-40F5-A8D6-4F965830BB58",
+   "title": "Hallituskatu 7",
+   "date": {
+    "from": "1950-01-01",
+    "to": "1959-12-31"
+   },
+   "date_raw": "[1950-01-01 TO 1959-12-31]",
+   "photographers": [
+    "Kajantie, Arvo"
+   ],
+   "institution": "Helsingin kaupunginmuseo",
+   "licence": "PDM",
+   "record_url": "https://www.finna.fi/Record/hkm.AA59E019-834D-40F5-A8D6-4F965830BB58",
+   "snow": "no",
+   "tall": {
+    "url": "/photos/aa59e019-tall.webp",
+    "width": 900,
+    "height": 1451,
+    "bytes": 148720,
+    "focus": [
+     0.5,
+     0.4
+    ],
+    "crop": [
+     0.244271,
+     0.0,
+     0.411458,
+     1.0
+    ]
+   },
+   "wide": {
+    "url": "/photos/aa59e019-wide.webp",
+    "width": 1920,
+    "height": 1274,
+    "bytes": 271658,
+    "focus": [
+     0.5,
+     0.45
+    ]
+   }
+  },
+  {
+   "id": "hkm.2F8D57DB-9563-4D62-934D-26CD1F4AFDFA",
+   "title": "Unioninkatu 29",
+   "date": {
+    "from": "1950-01-01",
+    "to": "1959-12-31"
+   },
+   "date_raw": "[1950-01-01 TO 1959-12-31]",
+   "photographers": [
+    "Kajantie, Arvo"
+   ],
+   "institution": "Helsingin kaupunginmuseo",
+   "licence": "PDM",
+   "record_url": "https://www.finna.fi/Record/hkm.2F8D57DB-9563-4D62-934D-26CD1F4AFDFA",
+   "snow": "yes",
+   "tall": {
+    "url": "/photos/2f8d57db-tall.webp",
+    "width": 900,
+    "height": 1451,
+    "bytes": 126864,
+    "focus": [
+     0.5,
+     0.45
+    ],
+    "crop": [
+     0.010252,
+     0.0,
+     0.939274,
+     1.0
+    ]
+   },
+   "wide": {
+    "url": "/photos/2f8d57db-wide.webp",
+    "width": 1268,
+    "height": 1920,
+    "bytes": 198408,
+    "focus": [
+     0.5,
+     0.45
+    ]
+   }
+  },
+  {
+   "id": "hkm.7F8B922F-E08F-4E2F-A157-0E379193A82E",
+   "title": "Helsingin tuomiokirkko ja Suomen Turistiauto Oy:n linja-auto",
+   "date": {
+    "from": "1957-01-01",
+    "to": "1957-12-31"
+   },
+   "date_raw": "[1957-01-01 TO 1957-12-31]",
+   "photographers": [
+    "Kanerva, T."
+   ],
+   "institution": "Helsingin kaupunginmuseo",
+   "licence": "PDM",
+   "record_url": "https://www.finna.fi/Record/hkm.7F8B922F-E08F-4E2F-A157-0E379193A82E",
+   "snow": "no",
+   "tall": {
+    "url": "/photos/7f8b922f-tall.webp",
+    "width": 900,
+    "height": 1451,
+    "bytes": 137738,
+    "focus": [
+     0.5,
+     0.4
+    ],
+    "crop": [
+     0.23822,
+     0.0,
+     0.62356,
+     1.0
+    ]
+   },
+   "wide": {
+    "url": "/photos/7f8b922f-wide.webp",
+    "width": 1400,
+    "height": 1407,
+    "bytes": 272006,
+    "focus": [
+     0.5,
+     0.42
+    ]
+   }
+  },
+  {
+   "id": "hkm.CABC9583-7885-4E13-8F15-15FCD4E36AE7",
+   "title": "Helsingin Tuomiokirkko ja Senaatintori",
+   "date": {
+    "from": "1962-02-01",
+    "to": "1962-02-28"
+   },
+   "date_raw": "[1962-02-01 TO 1962-02-28]",
+   "photographers": [
+    "von Bonin, Volker"
+   ],
+   "institution": "Helsingin kaupunginmuseo",
+   "licence": "PDM",
+   "record_url": "https://www.finna.fi/Record/hkm.CABC9583-7885-4E13-8F15-15FCD4E36AE7",
+   "snow": "yes",
+   "tall": {
+    "url": "/photos/cabc9583-tall.webp",
+    "width": 900,
+    "height": 1452,
+    "bytes": 112120,
+    "focus": [
+     0.5,
+     0.4
+    ],
+    "crop": [
+     0.110417,
+     0.0,
+     0.61875,
+     1.0
+    ]
+   },
+   "wide": {
+    "url": "/photos/cabc9583-wide.webp",
+    "width": 1920,
+    "height": 1916,
+    "bytes": 362384,
+    "focus": [
+     0.5,
+     0.42
+    ]
+   }
+  },
+  {
+   "id": "hkm.6E249357-A176-485D-AF84-83A860CC94F0",
+   "title": "Joulukuusi Senaatintorilla",
+   "date": {
+    "from": "1967-01-01",
+    "to": "1967-01-31"
+   },
+   "date_raw": "[1967-01-01 TO 1967-01-31]",
+   "photographers": [
+    "von Bonin, Volker"
+   ],
+   "institution": "Helsingin kaupunginmuseo",
+   "licence": "PDM",
+   "record_url": "https://www.finna.fi/Record/hkm.6E249357-A176-485D-AF84-83A860CC94F0",
+   "snow": "yes",
+   "tall": {
+    "url": "/photos/6e249357-tall.webp",
+    "width": 900,
+    "height": 1452,
+    "bytes": 125040,
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "crop": [
+     0.110417,
+     0.0,
+     0.619271,
+     1.0
+    ]
+   },
+   "wide": {
+    "url": "/photos/6e249357-wide.webp",
+    "width": 1920,
+    "height": 1918,
+    "bytes": 332664,
+    "focus": [
+     0.5,
+     0.38
+    ]
+   }
+  },
+  {
+   "id": "hkm.52676B6A-981F-4870-98A4-DBECA835F630",
+   "title": "Joulukuusi Senaatintorilla",
+   "date": {
+    "from": "1971-01-05",
+    "to": "1971-01-05"
+   },
+   "date_raw": "1971-01-05",
+   "photographers": [
+    "Foto Roos"
+   ],
+   "institution": "Helsingin kaupunginmuseo",
+   "licence": "PDM",
+   "record_url": "https://www.finna.fi/Record/hkm.52676B6A-981F-4870-98A4-DBECA835F630",
+   "snow": "yes",
+   "tall": {
+    "url": "/photos/52676b6a-tall.webp",
+    "width": 900,
+    "height": 1452,
+    "bytes": 96206,
+    "focus": [
+     0.5,
+     0.4
+    ],
+    "crop": [
+     0.025,
+     0.0,
+     0.85,
+     1.0
+    ]
+   },
+   "wide": {
+    "url": "/photos/52676b6a-wide.webp",
+    "width": 1400,
+    "height": 1920,
+    "bytes": 168728,
+    "focus": [
+     0.5,
+     0.35
+    ]
+   }
+  },
+  {
+   "id": "hkm.06B8B6C2-2BAF-43D3-9BCF-4C70902D5F97",
+   "title": "Hallituskatu 7",
+   "date": {
+    "from": "1970-09-01",
+    "to": "1970-09-30"
+   },
+   "date_raw": "[1970-09-01 TO 1970-09-30]",
+   "photographers": [
+    "Rista, Eeva"
+   ],
+   "institution": "Helsingin kaupunginmuseo",
+   "licence": "PDM",
+   "record_url": "https://www.finna.fi/Record/hkm.06B8B6C2-2BAF-43D3-9BCF-4C70902D5F97",
+   "snow": "no",
+   "tall": {
+    "url": "/photos/06b8b6c2-tall.webp",
+    "width": 900,
+    "height": 1452,
+    "bytes": 103842,
+    "focus": [
+     0.578,
+     0.35
+    ],
+    "crop": [
+     0.052548,
+     0.0,
+     0.947452,
+     1.0
+    ]
+   },
+   "wide": {
+    "url": "/photos/06b8b6c2-wide.webp",
+    "width": 1256,
+    "height": 1920,
+    "bytes": 160220,
+    "focus": [
+     0.5,
+     0.27
+    ]
+   }
+  },
+  {
+   "id": "hkm.1268843D-C65B-4D10-AE9A-F85EA1EF54E4",
+   "title": "Joulukuusi Senaatintorilla",
+   "date": {
+    "from": "1971-01-05",
+    "to": "1971-01-05"
+   },
+   "date_raw": "1971-01-05",
+   "photographers": [
+    "Foto Roos"
+   ],
+   "institution": "Helsingin kaupunginmuseo",
+   "licence": "PDM",
+   "record_url": "https://www.finna.fi/Record/hkm.1268843D-C65B-4D10-AE9A-F85EA1EF54E4",
+   "snow": "yes",
+   "tall": {
+    "url": "/photos/1268843d-tall.webp",
+    "width": 900,
+    "height": 1451,
+    "bytes": 95784,
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "crop": [
+     0.226562,
+     0.0,
+     0.446875,
+     1.0
+    ]
+   },
+   "wide": {
+    "url": "/photos/1268843d-wide.webp",
+    "width": 1920,
+    "height": 1383,
+    "bytes": 191856,
+    "focus": [
+     0.5,
+     0.5
+    ]
+   }
+  },
+  {
+   "id": "hkm.14CFF3F9-4B57-4528-A6DB-F10C20097FD1",
+   "title": "Tuomiokirkko ja Senaatintori",
+   "date": {
+    "from": "1981-07-01",
+    "to": "1981-07-31"
+   },
+   "date_raw": "[1981-07-01 TO 1981-07-31]",
+   "photographers": [
+    "von Bonin, Volker"
+   ],
+   "institution": "Helsingin kaupunginmuseo",
+   "licence": "CC BY 4.0",
+   "record_url": "https://www.finna.fi/Record/hkm.14CFF3F9-4B57-4528-A6DB-F10C20097FD1",
+   "snow": "no",
+   "tall": {
+    "url": "/photos/14cff3f9-tall.webp",
+    "width": 900,
+    "height": 1451,
+    "bytes": 177130,
+    "focus": [
+     0.5,
+     0.4
+    ],
+    "crop": [
+     0.109489,
+     0.0,
+     0.620959,
+     1.0
+    ]
+   },
+   "wide": {
+    "url": "/photos/14cff3f9-wide.webp",
+    "width": 1400,
+    "height": 1401,
+    "bytes": 311462,
+    "focus": [
+     0.5,
+     0.34
+    ]
+   }
+  },
+  {
+   "id": "hkm.44672F17-3330-496B-B461-8D036C0FDC02",
+   "title": "Senaatintori , Tuomiokirkko ja Aleksanteri II :n patsas huhtikuisen lumisateen jälkeen",
+   "date": {
+    "from": "1982-04-01",
+    "to": "1982-04-30"
+   },
+   "date_raw": "[1982-04-01 TO 1982-04-30]",
+   "photographers": [
+    "von Bonin, Volker"
+   ],
+   "institution": "Helsingin kaupunginmuseo",
+   "licence": "CC BY 4.0",
+   "record_url": "https://www.finna.fi/Record/hkm.44672F17-3330-496B-B461-8D036C0FDC02",
+   "snow": "yes",
+   "tall": {
+    "url": "/photos/44672f17-tall.webp",
+    "width": 900,
+    "height": 1451,
+    "bytes": 140374,
+    "focus": [
+     0.5,
+     0.4
+    ],
+    "crop": [
+     0.126967,
+     0.0,
+     0.646229,
+     1.0
+    ]
+   },
+   "wide": {
+    "url": "/photos/44672f17-wide.webp",
+    "width": 1400,
+    "height": 1458,
+    "bytes": 193496,
+    "focus": [
+     0.5,
+     0.35
+    ]
+   }
+  },
+  {
+   "id": "hkm.8D727349-E9F7-4E2D-8017-ABC2B0D44812",
+   "title": "Helsingin tuomiokirkko Senaatintorin puolelta",
+   "date": {
+    "from": "1995-05-01",
+    "to": "1995-05-31"
+   },
+   "date_raw": "[1995-05-01 TO 1995-05-31]",
+   "photographers": [
+    "Huuhka, Matti"
+   ],
+   "institution": "Helsingin kaupunginmuseo",
+   "licence": "CC BY 4.0",
+   "record_url": "https://www.finna.fi/Record/hkm.8D727349-E9F7-4E2D-8017-ABC2B0D44812",
+   "snow": "no",
+   "tall": {
+    "url": "/photos/8d727349-tall.webp",
+    "width": 900,
+    "height": 1452,
+    "bytes": 143412,
+    "focus": [
+     0.492,
+     0.45
+    ],
+    "crop": [
+     0.0,
+     0.0,
+     0.853047,
+     1.0
+    ]
+   },
+   "wide": {
+    "url": "/photos/8d727349-wide.webp",
+    "width": 1395,
+    "height": 1920,
+    "bytes": 251606,
+    "focus": [
+     0.5,
+     0.42
+    ]
+   }
+  },
+  {
+   "id": "hkm.A754C4F4-A89A-4827-80D6-EA5E0217E51F",
+   "title": "Helsingin tuomiokirkko Senaattintorin puolelta Yliopiston päärakennuksen portailta nähtynä",
+   "date": {
+    "from": "1995-05-01",
+    "to": "1995-05-31"
+   },
+   "date_raw": "[1995-05-01 TO 1995-05-31]",
+   "photographers": [
+    "Huuhka, Matti"
+   ],
+   "institution": "Helsingin kaupunginmuseo",
+   "licence": "CC BY 4.0",
+   "record_url": "https://www.finna.fi/Record/hkm.A754C4F4-A89A-4827-80D6-EA5E0217E51F",
+   "snow": "no",
+   "tall": {
+    "url": "/photos/a754c4f4-tall.webp",
+    "width": 900,
+    "height": 1451,
+    "bytes": 127640,
+    "focus": [
+     0.5,
+     0.45
+    ],
+    "crop": [
+     0.314063,
+     0.0,
+     0.451562,
+     1.0
+    ]
+   },
+   "wide": {
+    "url": "/photos/a754c4f4-wide.webp",
+    "width": 1920,
+    "height": 1398,
+    "bytes": 262422,
+    "focus": [
+     0.5,
+     0.45
+    ]
+   }
+  },
+  {
+   "id": "hkm.0C209D85-A8A5-4CCF-B6AC-1708264C71D1",
+   "title": "Helsingin tuomiokirkko Senaatintorilta nähtynä",
+   "date": {
+    "from": "1995-05-01",
+    "to": "1995-05-31"
+   },
+   "date_raw": "[1995-05-01 TO 1995-05-31]",
+   "photographers": [
+    "Huuhka, Matti"
+   ],
+   "institution": "Helsingin kaupunginmuseo",
+   "licence": "CC BY 4.0",
+   "record_url": "https://www.finna.fi/Record/hkm.0C209D85-A8A5-4CCF-B6AC-1708264C71D1",
+   "snow": "no",
+   "tall": {
+    "url": "/photos/0c209d85-tall.webp",
+    "width": 900,
+    "height": 1452,
+    "bytes": 155030,
+    "focus": [
+     0.5,
+     0.35
+    ],
+    "crop": [
+     0.055,
+     0.0,
+     0.85,
+     1.0
+    ]
+   },
+   "wide": {
+    "url": "/photos/0c209d85-wide.webp",
+    "width": 1400,
+    "height": 1920,
+    "bytes": 287678,
+    "focus": [
+     0.5,
+     0.33
+    ]
+   }
+  },
+  {
+   "id": "hkm.72ac8753-d471-4dfb-9d37-6e29f377cdaf",
+   "title": "Helsingin lumikirkko.",
+   "date": {
+    "from": "2000-02-05",
+    "to": "2000-02-05"
+   },
+   "date_raw": "2000-02-05",
+   "photographers": [
+    "Vyhtinen, Pekka"
+   ],
+   "institution": "Helsingin kaupunginmuseo",
+   "licence": "CC BY 4.0",
+   "record_url": "https://www.finna.fi/Record/hkm.72ac8753-d471-4dfb-9d37-6e29f377cdaf",
+   "snow": "yes",
+   "tall": {
+    "url": "/photos/72ac8753-tall.webp",
+    "width": 900,
+    "height": 1450,
+    "bytes": 128738,
+    "focus": [
+     0.5,
+     0.45
+    ],
+    "crop": [
+     0.18,
+     0.0,
+     0.4,
+     1.0
+    ]
+   },
+   "wide": {
+    "url": "/photos/72ac8753-wide.webp",
+    "width": 1920,
+    "height": 1238,
+    "bytes": 208980,
+    "focus": [
+     0.5,
+     0.45
+    ]
+   }
+  },
+  {
+   "id": "hkm.8366660B-B65E-4D30-960D-4480313A73AD",
+   "title": "Joulutori Senaatintorilla iltavalaistuksessa",
+   "date": {
+    "from": "2018-12-01",
+    "to": "2018-12-01"
+   },
+   "date_raw": "2018-12-01",
+   "photographers": [
+    "Vyhtinen, Pekka"
+   ],
+   "institution": "Helsingin kaupunginmuseo",
+   "licence": "CC BY 4.0",
+   "record_url": "https://www.finna.fi/Record/hkm.8366660B-B65E-4D30-960D-4480313A73AD",
+   "snow": "no",
+   "tall": {
+    "url": "/photos/8366660b-tall.webp",
+    "width": 900,
+    "height": 1452,
+    "bytes": 143370,
+    "focus": [
+     0.5,
+     0.45
+    ],
+    "crop": [
+     0.29375,
+     0.0,
+     0.4125,
+     1.0
+    ]
+   },
+   "wide": {
+    "url": "/photos/8366660b-wide.webp",
+    "width": 1920,
+    "height": 1278,
+    "bytes": 285834,
+    "focus": [
+     0.5,
+     0.45
+    ]
+   }
+  },
+  {
+   "id": "hkm.729FD5A4-7745-4E25-8129-B254524E1E2C",
+   "title": "Muutamia ihmisiä vappuaattona koronapandemian aiheuttamien poikkeusolojen tyhjentämillä Tuomiokirkon portailla",
+   "date": {
+    "from": "2020-04-30",
+    "to": "2020-04-30"
+   },
+   "date_raw": "2020-04-30",
+   "photographers": [
+    "Eweis, Yehia"
+   ],
+   "institution": "Helsingin kaupunginmuseo",
+   "licence": "CC BY 4.0",
+   "record_url": "https://www.finna.fi/Record/hkm.729FD5A4-7745-4E25-8129-B254524E1E2C",
+   "snow": "no",
+   "tall": {
+    "url": "/photos/729fd5a4-tall.webp",
+    "width": 900,
+    "height": 1451,
+    "bytes": 109418,
+    "focus": [
+     0.5,
+     0.4
+    ],
+    "crop": [
+     0.253125,
+     0.0,
+     0.413542,
+     1.0
+    ]
+   },
+   "wide": {
+    "url": "/photos/729fd5a4-wide.webp",
+    "width": 1920,
+    "height": 1280,
+    "bytes": 171188,
+    "focus": [
+     0.5,
+     0.42
+    ]
+   }
+  },
+  {
+   "id": "hkm.c98feab1-6209-4ad2-aeb4-8319b7de9132",
+   "title": "Helsingin tuomiokirkko talvella.",
+   "date": {
+    "from": "2022-12-14",
+    "to": "2022-12-14"
+   },
+   "date_raw": "2022-12-14",
+   "photographers": [
+    "Pyykkö, Katja"
+   ],
+   "institution": "Helsingin kaupunginmuseo",
+   "licence": "CC BY 4.0",
+   "record_url": "https://www.finna.fi/Record/hkm.c98feab1-6209-4ad2-aeb4-8319b7de9132",
+   "snow": "yes",
+   "tall": {
+    "url": "/photos/c98feab1-tall.webp",
+    "width": 900,
+    "height": 1451,
+    "bytes": 153786,
+    "focus": [
+     0.5,
+     0.4
+    ],
+    "crop": [
+     0.267333,
+     0.0,
+     0.465333,
+     1.0
+    ]
+   },
+   "wide": {
+    "url": "/photos/c98feab1-wide.webp",
+    "width": 1920,
+    "height": 1440,
+    "bytes": 266640,
+    "focus": [
+     0.5,
+     0.42
+    ]
+   }
+  },
+  {
+   "id": "hkm.1fb0d15d-8a6f-47f4-8d14-4f3d0b1e84eb",
+   "title": "Tuomaan markkinat.",
+   "date": {
+    "from": "2025-11-18",
+    "to": "2025-11-18"
+   },
+   "date_raw": "2025-11-18",
+   "photographers": [
+    "Vyhtinen, Pekka"
+   ],
+   "institution": "Helsingin kaupunginmuseo",
+   "licence": "CC BY 4.0",
+   "record_url": "https://www.finna.fi/Record/hkm.1fb0d15d-8a6f-47f4-8d14-4f3d0b1e84eb",
+   "snow": "no",
+   "tall": {
+    "url": "/photos/1fb0d15d-tall.webp",
+    "width": 900,
+    "height": 1452,
+    "bytes": 106690,
+    "focus": [
+     0.5,
+     0.4
+    ],
+    "crop": [
+     0.170057,
+     0.0,
+     0.620207,
+     1.0
+    ]
+   },
+   "wide": {
+    "url": "/photos/1fb0d15d-wide.webp",
+    "width": 1400,
+    "height": 1400,
+    "bytes": 134074,
+    "focus": [
+     0.5,
+     0.42
+    ]
+   }
+  }
+ ]
+}
