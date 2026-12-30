@@ -8,6 +8,11 @@
 <p align="center"><b><a href="https://valkeajoulu.eu">valkeajoulu.eu</a></b> · <a href="media/film-en.mp4">the film (35 s)</a></p>
 
 <p align="center">
+  ⭐ <b><a href="https://www.linkedin.com/posts/aalto-university_milloin-helsingiss%C3%A4-on-viimeksi-ollut-valkoinen-activity-7543941030971359233-GXCj">Featured by Aalto University</a></b> · over 16,500 years looked up in the first eight days<br/>
+  <sub>Counted from the site's anonymous year log, 23 to 30 December 2026.</sub>
+</p>
+
+<p align="center">
   <img alt="Spark 2.4.0" src="https://img.shields.io/badge/Spark-2.4.0-111?style=flat-square"/>
   <img alt="three.js 0.187" src="https://img.shields.io/badge/three.js-0.187-111?style=flat-square"/>
   <img alt="gsplat 1.5.3" src="https://img.shields.io/badge/gsplat-1.5.3-111?style=flat-square"/>
